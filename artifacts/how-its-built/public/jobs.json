@@ -1,24 +1,5 @@
 [
   {
-    "id": "8d140f3d",
-    "job_title": "Senior Technical Writer",
-    "company": "Guidewire Software",
-    "location": "Bangalore",
-    "experience": "6-8 Yrs",
-    "skills": [
-      "content development",
-      "information architecture",
-      "AWS",
-      "AI concepts"
-    ],
-    "summary": "",
-    "apply_url": "https://in.linkedin.com/jobs/view/senior-technical-writer-at-guidewire-software-4482027854",
-    "naukri_url": "https://www.naukri.com/job-listings-senior-technical-writer-guidewire-software-bengaluru-6-to-8-years-161026017369?src=companyPageJobsMob&xp=4&px=1",
-    "source": "LinkedIn + Naukri",
-    "date": "2026-11-21",
-    "verified_at": "2026-11-27T19:45:39Z"
-  },
-  {
     "id": "26722419",
     "job_title": "Content Systems Engineer, Technical Documentation",
     "company": "Glean",
@@ -30,6 +11,6 @@
     "naukri_url": null,
     "source": "LinkedIn",
     "date": "2026-11-21",
-    "verified_at": "2026-11-27T19:45:39Z"
+    "verified_at": "2026-11-28T18:37:55Z"
   }
 ]
