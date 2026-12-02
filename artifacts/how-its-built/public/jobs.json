@@ -1,1 +1,40 @@
-[]
+[
+  {
+    "id": "84d86b0c",
+    "job_title": "Documentation Engineer / Document Controller",
+    "company": "Infosys",
+    "location": "Bangalore",
+    "experience": "2-6 Yrs",
+    "skills": [
+      "Technical Documentation",
+      "Document Control",
+      "O&M Manual Preparation",
+      "Quality Management"
+    ],
+    "summary": "",
+    "apply_url": "https://www.naukri.com/job-listings-documentation-engineer-document-controller-infosys-noida-bengaluru-2-to-6-years-030625019372",
+    "naukri_url": "https://www.naukri.com/job-listings-documentation-engineer-document-controller-infosys-noida-bengaluru-2-to-6-years-030625019372",
+    "source": "Naukri",
+    "date": "2026-12-02",
+    "verified_at": "2026-12-02T08:28:46Z"
+  },
+  {
+    "id": "362016ad",
+    "job_title": "Technical Writer",
+    "company": "GE VERNOVA",
+    "location": "Bangalore",
+    "experience": "2-5 years",
+    "skills": [
+      "Oxygen XML Editor",
+      "XML",
+      "DITA",
+      "Confluence"
+    ],
+    "summary": "",
+    "apply_url": "https://www.naukri.com/job-listings-technical-writer-ge-vernova-bengaluru-2-to-5-years-271026022341",
+    "naukri_url": "https://www.naukri.com/job-listings-technical-writer-ge-vernova-bengaluru-2-to-5-years-271026022341",
+    "source": "Naukri",
+    "date": "2026-12-02",
+    "verified_at": "2026-12-02T08:28:46Z"
+  }
+]
