@@ -1,22 +1,73 @@
 [
   {
-    "id": "84d86b0c",
-    "job_title": "Documentation Engineer / Document Controller",
-    "company": "Infosys",
+    "id": "abbb4788",
+    "job_title": "Senior Technical Writer",
+    "company": "Equilend",
     "location": "Bangalore",
-    "experience": "2-6 Yrs",
-    "skills": [
-      "Technical Documentation",
-      "Document Control",
-      "O&M Manual Preparation",
-      "Quality Management"
-    ],
+    "experience": "Senior Level (5+ Yrs)",
+    "skills": [],
     "summary": "",
-    "apply_url": "https://www.naukri.com/job-listings-documentation-engineer-document-controller-infosys-noida-bengaluru-2-to-6-years-030625019372",
-    "naukri_url": "https://www.naukri.com/job-listings-documentation-engineer-document-controller-infosys-noida-bengaluru-2-to-6-years-030625019372",
-    "source": "Naukri",
-    "date": "2026-12-02",
-    "verified_at": "2026-12-02T08:28:46Z"
+    "apply_url": "https://in.linkedin.com/jobs/view/senior-technical-writer-at-equilend-4492629616",
+    "naukri_url": null,
+    "source": "LinkedIn",
+    "date": "2026-12-03",
+    "verified_at": "2026-12-03T13:08:05Z"
+  },
+  {
+    "id": "8d140f3d",
+    "job_title": "Senior Technical Writer",
+    "company": "Guidewire Software",
+    "location": "Bangalore",
+    "experience": "5+ Yrs",
+    "skills": [],
+    "summary": "",
+    "apply_url": "https://in.linkedin.com/jobs/view/senior-technical-writer-at-guidewire-software-4482027854",
+    "naukri_url": null,
+    "source": "LinkedIn",
+    "date": "2026-12-03",
+    "verified_at": "2026-12-03T13:08:05Z"
+  },
+  {
+    "id": "28f50482",
+    "job_title": "Senior Information Developer",
+    "company": "Arm",
+    "location": "Bangalore",
+    "experience": "Senior Level (5+ Yrs)",
+    "skills": [],
+    "summary": "",
+    "apply_url": "https://in.linkedin.com/jobs/view/senior-information-developer-at-arm-4479643619",
+    "naukri_url": null,
+    "source": "LinkedIn",
+    "date": "2026-12-03",
+    "verified_at": "2026-12-03T13:08:05Z"
+  },
+  {
+    "id": "33507b0c",
+    "job_title": "Technical Documentation Specialist",
+    "company": "OptikPrecision",
+    "location": "Bangalore Urban district",
+    "experience": "Mid-Senior Level",
+    "skills": [],
+    "summary": "",
+    "apply_url": "https://in.linkedin.com/jobs/view/technical-documentation-specialist-at-optikprecision-4462911867",
+    "naukri_url": null,
+    "source": "LinkedIn",
+    "date": "2026-12-03",
+    "verified_at": "2026-12-03T13:08:05Z"
+  },
+  {
+    "id": "b96b23dc",
+    "job_title": "Staff Technical Writer",
+    "company": "Fivetran",
+    "location": "Bangalore",
+    "experience": "8+ Yrs",
+    "skills": [],
+    "summary": "",
+    "apply_url": "https://in.linkedin.com/jobs/view/staff-technical-writer-at-fivetran-4479046315",
+    "naukri_url": null,
+    "source": "LinkedIn",
+    "date": "2026-12-03",
+    "verified_at": "2026-12-03T13:08:05Z"
   },
   {
     "id": "362016ad",
@@ -35,6 +86,6 @@
     "naukri_url": "https://www.naukri.com/job-listings-technical-writer-ge-vernova-bengaluru-2-to-5-years-271026022341",
     "source": "Naukri",
     "date": "2026-12-02",
-    "verified_at": "2026-12-02T08:28:46Z"
+    "verified_at": "2026-12-03T13:08:05Z"
   }
 ]
