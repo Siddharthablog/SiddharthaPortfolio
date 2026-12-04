@@ -4,28 +4,17 @@
     "job_title": "Senior Technical Writer",
     "company": "Equilend",
     "location": "Bangalore",
-    "experience": "Senior Level (5+ Yrs)",
-    "skills": [],
+    "experience": "4-9 Yrs",
+    "skills": [
+      "Documentation",
+      "Technical Writing"
+    ],
     "summary": "",
     "apply_url": "https://in.linkedin.com/jobs/view/senior-technical-writer-at-equilend-4492629616",
-    "naukri_url": null,
-    "source": "LinkedIn",
-    "date": "2026-12-03",
-    "verified_at": "2026-12-03T13:08:05Z"
-  },
-  {
-    "id": "8d140f3d",
-    "job_title": "Senior Technical Writer",
-    "company": "Guidewire Software",
-    "location": "Bangalore",
-    "experience": "5+ Yrs",
-    "skills": [],
-    "summary": "",
-    "apply_url": "https://in.linkedin.com/jobs/view/senior-technical-writer-at-guidewire-software-4482027854",
-    "naukri_url": null,
-    "source": "LinkedIn",
-    "date": "2026-12-03",
-    "verified_at": "2026-12-03T13:08:05Z"
+    "naukri_url": "https://www.naukri.com/senior-technical-writer-jobs-in-bangalore-bangalore",
+    "source": "LinkedIn + Naukri",
+    "date": "2026-12-04",
+    "verified_at": "2026-12-04T19:37:33Z"
   },
   {
     "id": "28f50482",
@@ -38,22 +27,8 @@
     "apply_url": "https://in.linkedin.com/jobs/view/senior-information-developer-at-arm-4479643619",
     "naukri_url": null,
     "source": "LinkedIn",
-    "date": "2026-12-03",
-    "verified_at": "2026-12-03T13:08:05Z"
-  },
-  {
-    "id": "33507b0c",
-    "job_title": "Technical Documentation Specialist",
-    "company": "OptikPrecision",
-    "location": "Bangalore Urban district",
-    "experience": "Mid-Senior Level",
-    "skills": [],
-    "summary": "",
-    "apply_url": "https://in.linkedin.com/jobs/view/technical-documentation-specialist-at-optikprecision-4462911867",
-    "naukri_url": null,
-    "source": "LinkedIn",
-    "date": "2026-12-03",
-    "verified_at": "2026-12-03T13:08:05Z"
+    "date": "2026-12-04",
+    "verified_at": "2026-12-04T19:37:33Z"
   },
   {
     "id": "b96b23dc",
@@ -66,26 +41,21 @@
     "apply_url": "https://in.linkedin.com/jobs/view/staff-technical-writer-at-fivetran-4479046315",
     "naukri_url": null,
     "source": "LinkedIn",
-    "date": "2026-12-03",
-    "verified_at": "2026-12-03T13:08:05Z"
+    "date": "2026-12-04",
+    "verified_at": "2026-12-04T19:37:33Z"
   },
   {
-    "id": "362016ad",
+    "id": "28e22997",
     "job_title": "Technical Writer",
-    "company": "GE VERNOVA",
+    "company": "Pri India IT Services",
     "location": "Bangalore",
-    "experience": "2-5 years",
-    "skills": [
-      "Oxygen XML Editor",
-      "XML",
-      "DITA",
-      "Confluence"
-    ],
+    "experience": "5-9 Yrs",
+    "skills": [],
     "summary": "",
-    "apply_url": "https://www.naukri.com/job-listings-technical-writer-ge-vernova-bengaluru-2-to-5-years-271026022341",
-    "naukri_url": "https://www.naukri.com/job-listings-technical-writer-ge-vernova-bengaluru-2-to-5-years-271026022341",
+    "apply_url": "https://www.naukri.com/job-listings-technical-writer-pri-india-it-services-bengaluru-5-to-9-years-021126013183",
+    "naukri_url": "https://www.naukri.com/job-listings-technical-writer-pri-india-it-services-bengaluru-5-to-9-years-021126013183",
     "source": "Naukri",
-    "date": "2026-12-02",
-    "verified_at": "2026-12-03T13:08:05Z"
+    "date": "2026-12-04",
+    "verified_at": "2026-12-04T19:37:33Z"
   }
 ]
