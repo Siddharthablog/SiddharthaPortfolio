@@ -2,82 +2,82 @@
   {
     "id": "327d1a40",
     "title": "Best AI Tools for Technical Writing in 2026 | HappySupport",
-    "summary": "The article lists top AI tools for technical writing in 2026, including Claude AI, Document360 with Eddy AI, and others, with pricing and use‑case details. It helps documentation teams choose AI assistants that boost drafting, restructuring, governance, and structured authoring efficiency.",
+    "summary": "The article lists the top AI tools for technical writing in 2026, featuring Claude AI, Document360 with Eddy AI, and other solutions like Grammarly Business, Mintlify, Acrolinx, and Paligo. It helps documentation teams choose AI assistants that boost drafting, restructuring, governance, and structured authoring efficiency.",
     "source": "Happysupport",
     "url": "https://www.happysupport.ai/en/blog/ai-tools-for-technical-writing",
     "tag": "AI Docs",
-    "date": "2026-12-04"
+    "date": "2026-12-05"
   },
   {
     "id": "be2a5e80",
     "title": "10 Best AI Tools for Technical Writing and Developer Documentation in 2026 | Pinggy Blog",
-    "summary": "The Pinggy Blog published a roundup of the ten leading AI‑powered tools for technical writing and developer documentation in 2026, including GPTinf, Grammarly, and Scribe. These tools automate content creation, improve language clarity, and generate step‑by‑step guides, helping documentation teams boost productivity and maintain higher‑quality docs",
+    "summary": "The Pinggy Blog published a roundup of the ten top AI tools for technical writing and developer documentation in 2026, including GPTinf, Grammarly, and Scribe. These tools help documentation teams automate drafting, enhance language quality, and generate step‑by‑step guides, boosting productivity and consistency.",
     "source": "Pinggy",
     "url": "https://pinggy.io/blog/best_ai_tools_for_technical_writing",
     "tag": "AI Docs",
-    "date": "2026-12-04"
+    "date": "2026-12-05"
+  },
+  {
+    "id": "c0074ae2",
+    "title": "API Documentation Best Practices (2026 Guide) | Post For Success",
+    "summary": "A 2026 guide outlines API documentation best practices, recommending a single source of truth via OpenAPI/AsyncAPI specs and auto‑generated reference docs. It helps technical writers keep docs in sync, treat docs as code, and enable AI consumption, reducing manual effort and drift.",
+    "source": "Postforsuccess",
+    "url": "https://postforsuccess.com/api-documentation-best-practices",
+    "tag": "API Standards",
+    "date": "2026-12-05"
   },
   {
     "id": "ccd39a2a",
     "title": "API Documentation: OpenAPI vs AsyncAPI 2026 | APIScout",
-    "summary": "The guide explains how to use OpenAPI 3.1.1 together with AsyncAPI 3.0.0 to document both HTTP endpoints and message‑driven contracts, offering quick‑start snippets and tool recommendations. This helps documentation teams produce unified, version‑consistent API docs, link related specs, and automate validation and SDK generation in CI pipelines.",
+    "summary": "The article explains how OpenAPI 3.1.1 and AsyncAPI 3.0.0 can be combined, advising quick‑start code samples, CI validation, and UI choices such as Scalar, Swagger UI or Redoc",
     "source": "Apiscout",
     "url": "https://apiscout.dev/guides/api-documentation-openapi-vs-asyncapi-2026",
     "tag": "API Standards",
-    "date": "2026-12-04"
-  },
-  {
-    "id": "e9d5b033",
-    "title": "AsyncAPI documentation generator: complete guide (July 2026) | Fern",
-    "summary": "A new comprehensive guide was released outlining how to generate and maintain AsyncAPI documentation, covering CI validation, linting, and automated regeneration. It helps technical writers keep event‑driven API references accurate and in sync with code, reducing drift and simplifying the creation of complete message‑sequence examples.",
-    "source": "Buildwithfern",
-    "url": "https://buildwithfern.com/post/asyncapi-documentation-generator",
-    "tag": "API Standards",
-    "date": "2026-12-04"
+    "date": "2026-12-05"
   },
   {
     "id": "0dee9e6c",
     "title": "What is DITA XML? Technical Writing & Content Management Guide",
-    "summary": "The article explains DITA (Darwin Information Typing Architecture), an open‑source XML‑based standard for structured authoring and content reuse. It shows how DITA enables efficient authoring, translation, and multi‑format publishing, helping technical writers manage large documentation sets.",
+    "summary": "The article explains DITA (Darwin Information Typing Architecture), an open‑source XML‑based standard for structured authoring and content reuse across documentation. It shows how DITA enables single‑source authoring, multi‑format publishing, translation, and scalable management of large doc sets, crucial for technical writers.",
     "source": "Instinctools",
     "url": "https://www.instinctools.com/blog/dita-xml",
     "tag": "DITA & Structured Content",
-    "date": "2026-12-04"
+    "date": "2026-12-05"
   },
   {
-    "id": "c68728b7",
-    "title": "DITA XML: A Reuse by Reference Architecture for Technical Documentation",
-    "summary": "The paper presents a DITA XML reuse‑by‑reference architecture that introduces type‑aware inheritance and specialized document types to separate content from context. This lets documentation teams create highly reusable, consistently typed topics, simplifying maintenance, transformation, and delivery across multiple outputs.",
-    "source": "Coverpages",
-    "url": "https://xml.coverpages.org/DITA-ReuseByReference.pdf",
+    "id": "2dce8e93",
+    "title": "XML vs DITA: How I Learned the Difference and When I Use Each",
+    "summary": "The article compares XML and DITA, explaining DITA’s standardized topic‑based authoring, reuse, and multichannel publishing versus XML’s flexible custom schemas. It helps technical writers decide when to adopt DITA for scalable, consistent docs or stick with lighter XML or docs‑as‑code approaches, guiding pilots and cost‑benefit decisions.",
+    "source": "Technicalwriterhq",
+    "url": "https://technicalwriterhq.com/writing/xml/xml-vs-dita",
     "tag": "DITA & Structured Content",
-    "date": "2026-12-04"
+    "date": "2026-12-05"
   },
   {
     "id": "9062e864",
     "title": "Docs as Code for Technical Writers: The Complete Guide (2026)",
-    "summary": "The 2026 guide “Docs as Code for Technical Writers” outlines a step‑by‑step toolchain—from installing a code editor and package manager to configuring YAML, Git, and CI",
+    "summary": "The guide walks technical writers through adopting a Docs‑as‑Code workflow—installing a code editor, package manager, static site generator, configuring YAML and Git, and setting up CI/CD pipelines to automatically build and publish docs. This matters because it lets documentation teams keep content in sync with code, leverage version control, and streamline publishing through automation.",
     "source": "Adoc-studio",
     "url": "https://www.adoc-studio.app/blog/docs-as-code",
     "tag": "DevOps & CI/CD",
-    "date": "2026-12-04"
+    "date": "2026-12-05"
   },
   {
     "id": "6385e7ab",
     "title": "Docs-as-Code in 2026: The Complete Guide | Unmarkdown™ Blog",
-    "summary": "The Unmarkdown blog published a comprehensive 2026 guide to docs-as-code, outlining how to write, review, test, and deploy documentation using software development tools like Markdown, Git, pull requests, and CI/CD. It shows technical writers how to adopt modern development workflows, improving version control, collaboration, and automation of docs.",
+    "summary": "A new comprehensive guide on Docs-as-Code for 2026 was published, outlining modern practices like using Markdown, Git, pull requests, and CI/CD for documentation. It shows how adopting software development workflows can improve version control, collaboration, and automated publishing for technical writers.",
     "source": "Unmarkdown",
     "url": "https://unmarkdown.com/blog/docs-as-code-2026",
     "tag": "DevOps & CI/CD",
-    "date": "2026-12-04"
+    "date": "2026-12-05"
   },
   {
-    "id": "44fd8536",
-    "title": "18 best technical writing software tools (2026) - Topicary",
-    "summary": "The article presents a 2026 roundup of 18 top technical writing tools, highlighting static site generators like Docusaurus, MkDocs, and Sphinx, plus platforms such as GitBook, Mintlify, ReadMe, Document360, and Confluence. It helps docs teams choose appropriate tools based on needs for visual editing, workflow, analytics, and engineering involvement.",
-    "source": "Topicary",
-    "url": "https://www.topicary.com/blog/best-technical-writing-software",
+    "id": "2e92a212",
+    "title": "13 Best Technical Documentation Tools for Developers (2026) | AFFiNE",
+    "summary": "A 2026 roundup listed 13 leading technical documentation tools—including Docusaurus, Zensical, MkDocs, Sphinx, Starlight, GitBook and Mintlify—detailing their Markdown/MDX support, dependency footprints and pricing. This helps documentation teams quickly compare docs‑as‑code options, weigh install size and language compatibility, and choose the right platform for their workflow and budget.",
+    "source": "Affine",
+    "url": "https://affine.pro/blog/best-technical-documentation-software-tools-for-developers",
     "tag": "Dev Tools",
-    "date": "2026-12-04"
+    "date": "2026-12-05"
   }
 ]
