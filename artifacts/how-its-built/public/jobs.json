@@ -4,17 +4,14 @@
     "job_title": "Senior Technical Writer",
     "company": "Equilend",
     "location": "Bangalore",
-    "experience": "4-9 Yrs",
-    "skills": [
-      "Documentation",
-      "Technical Writing"
-    ],
+    "experience": "Senior Level (5+ Yrs)",
+    "skills": [],
     "summary": "",
     "apply_url": "https://in.linkedin.com/jobs/view/senior-technical-writer-at-equilend-4492629616",
-    "naukri_url": "https://www.naukri.com/senior-technical-writer-jobs-in-bangalore-bangalore",
-    "source": "LinkedIn + Naukri",
-    "date": "2026-12-04",
-    "verified_at": "2026-12-04T19:37:33Z"
+    "naukri_url": null,
+    "source": "LinkedIn",
+    "date": "2026-12-05",
+    "verified_at": "2026-12-05T19:05:48Z"
   },
   {
     "id": "28f50482",
@@ -27,8 +24,22 @@
     "apply_url": "https://in.linkedin.com/jobs/view/senior-information-developer-at-arm-4479643619",
     "naukri_url": null,
     "source": "LinkedIn",
-    "date": "2026-12-04",
-    "verified_at": "2026-12-04T19:37:33Z"
+    "date": "2026-12-05",
+    "verified_at": "2026-12-05T19:05:48Z"
+  },
+  {
+    "id": "26722419",
+    "job_title": "Content Systems Engineer, Technical Documentation",
+    "company": "Glean",
+    "location": "Bangalore",
+    "experience": "8-10 Yrs",
+    "skills": [],
+    "summary": "",
+    "apply_url": "https://in.linkedin.com/jobs/view/content-systems-engineer-technical-documentation-at-glean-4473860354",
+    "naukri_url": null,
+    "source": "LinkedIn",
+    "date": "2026-12-05",
+    "verified_at": "2026-12-05T19:05:48Z"
   },
   {
     "id": "b96b23dc",
@@ -41,21 +52,7 @@
     "apply_url": "https://in.linkedin.com/jobs/view/staff-technical-writer-at-fivetran-4479046315",
     "naukri_url": null,
     "source": "LinkedIn",
-    "date": "2026-12-04",
-    "verified_at": "2026-12-04T19:37:33Z"
-  },
-  {
-    "id": "28e22997",
-    "job_title": "Technical Writer",
-    "company": "Pri India IT Services",
-    "location": "Bangalore",
-    "experience": "5-9 Yrs",
-    "skills": [],
-    "summary": "",
-    "apply_url": "https://www.naukri.com/job-listings-technical-writer-pri-india-it-services-bengaluru-5-to-9-years-021126013183",
-    "naukri_url": "https://www.naukri.com/job-listings-technical-writer-pri-india-it-services-bengaluru-5-to-9-years-021126013183",
-    "source": "Naukri",
-    "date": "2026-12-04",
-    "verified_at": "2026-12-04T19:37:33Z"
+    "date": "2026-12-05",
+    "verified_at": "2026-12-05T19:05:48Z"
   }
 ]
