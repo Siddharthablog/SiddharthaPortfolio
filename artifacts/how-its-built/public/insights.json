@@ -1,83 +1,83 @@
 [
   {
-    "id": "be2a5e80",
-    "title": "10 Best AI Tools for Technical Writing and Developer Documentation in 2026 | Pinggy Blog",
-    "summary": "The Pinggy Blog published a roundup of the ten top AI tools for technical writing and developer documentation in 2026, highlighting features, pricing, and pros/cons of each. This gives documentation teams a curated guide to adopt AI‑assisted authoring, editing, and guide generation, boosting productivity and consistency across docs.",
-    "source": "Pinggy",
-    "url": "https://pinggy.io/blog/best_ai_tools_for_technical_writing",
+    "id": "2a8ad964",
+    "title": "Best AI Tools for Technical Writers in 2026: Docs, Diagrams & API Docs | AISO Tools",
+    "summary": "The article presents a 2026 roundup of AI writing assistants—Claude, ChatGPT and others—detailing their features like massive context windows, code‑aware drafting, and multilingual support. It matters because these tools help documentation teams produce accurate, consistent, and efficiently structured content, especially for large codebases and API references.",
+    "source": "Aisotools",
+    "url": "https://aisotools.com/blog/best-ai-tools-for-technical-writers-2026",
     "tag": "AI Docs",
-    "date": "2026-12-07"
+    "date": "2026-12-08"
   },
   {
-    "id": "327d1a40",
-    "title": "Best AI Tools for Technical Writing in 2026 | HappySupport",
-    "summary": "The article lists the top AI-powered tools for technical writing in 2026, covering assistants, structured authoring platforms, generators, governance, and maintenance solutions. It helps documentation teams choose AI solutions that streamline content creation, improve consistency, and automate upkeep, boosting productivity and quality.",
-    "source": "Happysupport",
-    "url": "https://www.happysupport.ai/en/blog/ai-tools-for-technical-writing",
+    "id": "bf4a806b",
+    "title": "9 Best AI Tools for Technical Writers (2026) — Writeinteractive",
+    "summary": "The article lists and compares nine AI tools, including Grammarly, Jasper, Notion AI, Document360 AI, and Paligo/MadCap AI, for technical writers in 2026. It helps documentation teams select appropriate AI assistants for polishing, content creation, knowledge‑base generation, and structured authoring, improving efficiency and governance.",
+    "source": "Writeinteractive",
+    "url": "https://www.writeinteractive.com/best-ai-tools-for-technical-writers",
     "tag": "AI Docs",
-    "date": "2026-12-07"
+    "date": "2026-12-08"
   },
   {
     "id": "ccd39a2a",
     "title": "API Documentation: OpenAPI vs AsyncAPI 2026 | APIScout",
-    "summary": "The article outlines how OpenAPI 3.1.1 and AsyncAPI 3.0.0 can be combined in documentation, offering quick‑start examples and tool recommendations. It guides documentation teams to produce unified, version‑consistent docs for both HTTP and event‑driven APIs, improving CI validation and generator integration.",
+    "summary": "The article compares OpenAPI 3.1.1 and AsyncAPI 3.0.0 specifications and outlines best‑practice guidelines for API documentation. It helps technical writers choose the right contract format and adopt practical patterns—quick‑starts, runnable examples, error docs, changelogs, SDKs—to produce clearer, more usable API docs.",
     "source": "Apiscout",
     "url": "https://apiscout.dev/guides/api-documentation-openapi-vs-asyncapi-2026",
     "tag": "API Standards",
-    "date": "2026-12-07"
+    "date": "2026-12-08"
   },
   {
-    "id": "e9d5b033",
-    "title": "AsyncAPI documentation generator: complete guide (July 2026) | Fern",
-    "summary": "A new comprehensive guide was released showing how to generate, validate, and automatically regenerate AsyncAPI documentation, with CI linting and example message sequences. It enables technical writers to keep event‑driven API docs accurate, up‑to‑date, and usable despite the complexities of interactive testing.",
-    "source": "Buildwithfern",
-    "url": "https://buildwithfern.com/post/asyncapi-documentation-generator",
+    "id": "c0074ae2",
+    "title": "API Documentation Best Practices (2026 Guide) | Post For Success",
+    "summary": "A 2026 guide outlines API documentation best practices, emphasizing a single source of truth via OpenAPI/AsyncAPI specs that auto‑generate reference docs and include seven core sections. It helps docs teams treat API docs as code, preventing drift, enabling CI validation, and making content machine‑readable for AI agents.",
+    "source": "Postforsuccess",
+    "url": "https://postforsuccess.com/api-documentation-best-practices",
     "tag": "API Standards",
-    "date": "2026-12-07"
+    "date": "2026-12-08"
   },
   {
-    "id": "0dee9e6c",
-    "title": "What is DITA XML? Technical Writing & Content Management Guide",
-    "summary": "The article explains DITA XML, an open‑source XML‑based standard for structured authoring and content reuse. It shows how DITA enables efficient authoring, translation, and multi‑format publishing, helping technical writers manage large documentation sets.",
-    "source": "Instinctools",
-    "url": "https://www.instinctools.com/blog/dita-xml",
+    "id": "f500e522",
+    "title": "6 Reasons to Use DITA XML for Your Technical Documentation.",
+    "summary": "The article outlines six reasons to adopt DITA XML for technical documentation, highlighting its content reuse, single‑sourcing, and modular architecture. It matters because DITA enables writers to update content once and propagate changes everywhere, cutting maintenance time, translation costs, and ensuring consistency.",
+    "source": "Unistra",
+    "url": "https://mastertcloc.unistra.fr/2024/04/26/dita-xml-documentation-reasons",
     "tag": "DITA & Structured Content",
-    "date": "2026-12-07"
+    "date": "2026-12-08"
   },
   {
-    "id": "2dce8e93",
-    "title": "XML vs DITA: How I Learned the Difference and When I Use Each",
-    "summary": "The article compares XML’s flexible, custom schemas with DITA’s predefined, topic‑based structure, showing when each is appropriate. It helps documentation teams choose the right structured authoring strategy for reuse, consistency, and scalable multichannel publishing.",
-    "source": "Technicalwriterhq",
-    "url": "https://technicalwriterhq.com/writing/xml/xml-vs-dita",
+    "id": "09dca856",
+    "title": "DITA",
+    "summary": "The article explains DITA’s XML‑based structured authoring approach, highlighting modular topics, maps, and reusable components. It lets documentation teams manage content at the component level, boosting reuse, consistency, and scalability for manuals, API guides, and other technical docs.",
+    "source": "Heretto",
+    "url": "https://www.heretto.com/dita",
     "tag": "DITA & Structured Content",
-    "date": "2026-12-07"
-  },
-  {
-    "id": "3994496c",
-    "title": "What Is Docs as Code? A Practical Guide for 2026 | Docsio",
-    "summary": "The article explains the Docs as Code approach, using Git, Markdown, pull requests, CI/CD pipelines, and static site generators to write, review, and publish documentation. It matters for documentation teams because it brings software‑development rigor—full version control, automated checks, and streamlined deployment—improving quality, collaboration, and efficiency.",
-    "source": "Docsio",
-    "url": "https://docsio.co/blog/docs-as-code",
-    "tag": "DevOps & CI/CD",
-    "date": "2026-12-07"
+    "date": "2026-12-08"
   },
   {
     "id": "9062e864",
     "title": "Docs as Code for Technical Writers: The Complete Guide (2026)",
-    "summary": "The guide shows how to set up CI/CD pipelines that automatically build and publish documentation whenever changes are made to the docs repository or codebase. This automation keeps documentation continuously in sync with software, reducing manual updates and ensuring technical writers deliver always‑current, reliable content.",
+    "summary": "An updated 2026 guide to Docs-as-Code was published, showing writers how to use code editors, static site generators, Git, and CI/CD pipelines to automate doc builds. This lets documentation teams keep content continuously in sync with code, streamline publishing, and produce multiple output formats like HTML and PDF.",
     "source": "Adoc-studio",
     "url": "https://www.adoc-studio.app/blog/docs-as-code",
     "tag": "DevOps & CI/CD",
-    "date": "2026-12-07"
+    "date": "2026-12-08"
   },
   {
-    "id": "44fd8536",
-    "title": "18 best technical writing software tools (2026) - Topicary",
-    "summary": "The 2026 Topicary guide lists 18 top technical writing tools, highlighting static site generators like Docusaurus, MkDocs, and Sphinx alongside platforms such as GitBook, Confluence, and Document360. It helps documentation teams decide between code‑first, open‑source solutions and visual editors, clarifying trade‑offs in workflow, licensing, and engineering involvement.",
-    "source": "Topicary",
-    "url": "https://www.topicary.com/blog/best-technical-writing-software",
+    "id": "fa67f4f5",
+    "title": "8 Best AI Technical Writing & Documentation Tools in 2026",
+    "summary": "The article lists the eight leading AI‑powered technical writing and documentation tools for 2026 and explains the four pillars of modern writing architecture, highlighting docs‑as‑code and repository co‑location.",
+    "source": "Aicentralresources",
+    "url": "https://www.aicentralresources.com/blog/8-best-ai-technical-writing-tools",
+    "tag": "DevOps & CI/CD",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "51b5ebdb",
+    "title": "The Technical Writer Roadmap for 2026: The $120K Career Nobody Talks About | BirJob",
+    "summary": "The article presents a 2026 Technical Writer Roadmap, highlighting the docs-as-code movement, Git workflows, and popular static site generators like Docusaurus, MkDocs, and Read the Docs. It matters because mastering these tools and CI/CD practices is now essential for documentation teams to produce, version, and deploy modern, automated docs.",
+    "source": "Birjob",
+    "url": "https://www.birjob.com/blog/technical-writer-roadmap-2026",
     "tag": "Dev Tools",
-    "date": "2026-12-07"
+    "date": "2026-12-08"
   }
 ]
