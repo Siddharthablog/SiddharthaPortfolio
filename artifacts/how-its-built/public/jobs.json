@@ -16,21 +16,21 @@
     "naukri_url": "https://www.naukri.com/senior-technical-writer-jobs-in-bangalore-bengaluru-karnataka",
     "source": "LinkedIn + Naukri",
     "date": "2026-12-06",
-    "verified_at": "2026-12-06T19:04:24Z"
+    "verified_at": "2026-12-08T00:20:11Z"
   },
   {
-    "id": "40d806b9",
+    "id": "abbb4788",
     "job_title": "Senior Technical Writer",
-    "company": "Epsilon",
+    "company": "Equilend",
     "location": "Bangalore",
-    "experience": "5+ Yrs",
+    "experience": "Senior Level (5+ Yrs)",
     "skills": [],
     "summary": "",
-    "apply_url": "https://in.linkedin.com/jobs/view/senior-technical-writer-at-epsilon-4489557474",
+    "apply_url": "https://in.linkedin.com/jobs/view/senior-technical-writer-at-equilend-4492629616",
     "naukri_url": null,
     "source": "LinkedIn",
-    "date": "2026-12-06",
-    "verified_at": "2026-12-06T19:04:24Z"
+    "date": "2026-12-08",
+    "verified_at": "2026-12-08T00:20:11Z"
   },
   {
     "id": "8d140f3d",
@@ -43,8 +43,50 @@
     "apply_url": "https://in.linkedin.com/jobs/view/senior-technical-writer-at-guidewire-software-4482027854",
     "naukri_url": null,
     "source": "LinkedIn",
-    "date": "2026-12-06",
-    "verified_at": "2026-12-06T19:04:24Z"
+    "date": "2026-12-08",
+    "verified_at": "2026-12-08T00:20:11Z"
+  },
+  {
+    "id": "40d806b9",
+    "job_title": "Senior Technical Writer",
+    "company": "Epsilon",
+    "location": "Bangalore",
+    "experience": "5+ Yrs",
+    "skills": [],
+    "summary": "",
+    "apply_url": "https://in.linkedin.com/jobs/view/senior-technical-writer-at-epsilon-4489557474",
+    "naukri_url": null,
+    "source": "LinkedIn",
+    "date": "2026-12-08",
+    "verified_at": "2026-12-08T00:20:11Z"
+  },
+  {
+    "id": "28f50482",
+    "job_title": "Senior Information Developer",
+    "company": "Arm",
+    "location": "Bangalore",
+    "experience": "Senior Level (5+ Yrs)",
+    "skills": [],
+    "summary": "",
+    "apply_url": "https://in.linkedin.com/jobs/view/senior-information-developer-at-arm-4479643619",
+    "naukri_url": null,
+    "source": "LinkedIn",
+    "date": "2026-12-08",
+    "verified_at": "2026-12-08T00:20:11Z"
+  },
+  {
+    "id": "bb7d61b7",
+    "job_title": "Manager, Technical Writer",
+    "company": "MongoDB",
+    "location": "Bangalore",
+    "experience": "2+ Yrs",
+    "skills": [],
+    "summary": "",
+    "apply_url": "https://in.linkedin.com/jobs/view/manager-technical-writer-at-mongodb-4478798439",
+    "naukri_url": null,
+    "source": "LinkedIn",
+    "date": "2026-12-08",
+    "verified_at": "2026-12-08T00:20:11Z"
   },
   {
     "id": "34a3620e",
@@ -58,21 +100,7 @@
     "naukri_url": null,
     "source": "LinkedIn",
     "date": "2026-12-06",
-    "verified_at": "2026-12-06T19:04:24Z"
-  },
-  {
-    "id": "33507b0c",
-    "job_title": "Technical Documentation Specialist",
-    "company": "OptikPrecision",
-    "location": "Bangalore Urban district",
-    "experience": "Mid-Senior Level",
-    "skills": [],
-    "summary": "",
-    "apply_url": "https://in.linkedin.com/jobs/view/technical-documentation-specialist-at-optikprecision-4462911867",
-    "naukri_url": null,
-    "source": "LinkedIn",
-    "date": "2026-12-06",
-    "verified_at": "2026-12-06T19:04:24Z"
+    "verified_at": "2026-12-08T00:20:11Z"
   },
   {
     "id": "26722419",
@@ -86,35 +114,7 @@
     "naukri_url": null,
     "source": "LinkedIn",
     "date": "2026-12-06",
-    "verified_at": "2026-12-06T19:04:24Z"
-  },
-  {
-    "id": "abbb4788",
-    "job_title": "Senior Technical Writer",
-    "company": "Equilend",
-    "location": "Bangalore",
-    "experience": "Senior Level (5+ Yrs)",
-    "skills": [],
-    "summary": "",
-    "apply_url": "https://in.linkedin.com/jobs/view/senior-technical-writer-at-equilend-4492629616",
-    "naukri_url": null,
-    "source": "LinkedIn",
-    "date": "2026-12-05",
-    "verified_at": "2026-12-06T19:04:24Z"
-  },
-  {
-    "id": "28f50482",
-    "job_title": "Senior Information Developer",
-    "company": "Arm",
-    "location": "Bangalore",
-    "experience": "Senior Level (5+ Yrs)",
-    "skills": [],
-    "summary": "",
-    "apply_url": "https://in.linkedin.com/jobs/view/senior-information-developer-at-arm-4479643619",
-    "naukri_url": null,
-    "source": "LinkedIn",
-    "date": "2026-12-05",
-    "verified_at": "2026-12-06T19:04:24Z"
+    "verified_at": "2026-12-08T00:20:11Z"
   },
   {
     "id": "b96b23dc",
@@ -128,24 +128,44 @@
     "naukri_url": null,
     "source": "LinkedIn",
     "date": "2026-12-05",
-    "verified_at": "2026-12-06T19:04:24Z"
+    "verified_at": "2026-12-08T00:20:11Z"
+  },
+  {
+    "id": "84d86b0c",
+    "job_title": "Documentation Engineer / Document Controller",
+    "company": "Infosys",
+    "location": "Bangalore",
+    "experience": "2-6 Yrs",
+    "skills": [
+      "Technical Documentation",
+      "Document Control",
+      "O&M Manuals",
+      "Quality Management"
+    ],
+    "summary": "",
+    "apply_url": "https://www.naukri.com/job-listings-documentation-engineer-document-controller-infosys-noida-bengaluru-2-to-6-years-030625019372",
+    "naukri_url": "https://www.naukri.com/job-listings-documentation-engineer-document-controller-infosys-noida-bengaluru-2-to-6-years-030625019372",
+    "source": "Naukri",
+    "date": "2026-12-08",
+    "verified_at": "2026-12-08T00:20:11Z"
   },
   {
     "id": "4c1fde9e",
-    "job_title": "Senior UX Writer",
-    "company": "Om Human Resource Agency",
+    "job_title": "Senior UX Writer - Content Strategist",
+    "company": "OM Human Resource Agency",
     "location": "Bangalore",
-    "experience": "6-11 Yrs",
+    "experience": "4-8 Yrs",
     "skills": [
-      "Content Strategy",
       "UX Writing",
-      "Analytical Thinking"
+      "Content Strategy",
+      "User Research",
+      "Copywriting"
     ],
     "summary": "",
     "apply_url": "https://www.naukri.com/job-listings-senior-ux-writer-content-strategist-om-human-resource-agency-noida-6-to-11-years-130426014421",
     "naukri_url": "https://www.naukri.com/job-listings-senior-ux-writer-content-strategist-om-human-resource-agency-noida-6-to-11-years-130426014421",
     "source": "Naukri",
-    "date": "2026-12-06",
-    "verified_at": "2026-12-06T19:04:24Z"
+    "date": "2026-12-08",
+    "verified_at": "2026-12-08T00:20:11Z"
   }
 ]
