@@ -16,35 +16,63 @@
     "naukri_url": "https://www.naukri.com/senior-technical-writer-jobs-in-bangalore-bengaluru-karnataka",
     "source": "LinkedIn + Naukri",
     "date": "2026-12-06",
-    "verified_at": "2026-12-08T00:20:11Z"
+    "verified_at": "2026-12-08T22:15:51Z"
   },
   {
-    "id": "abbb4788",
-    "job_title": "Senior Technical Writer",
-    "company": "Equilend",
+    "id": "3f181492",
+    "job_title": "Hardware Documentation Management Engineer",
+    "company": "Capgemini Engineering",
     "location": "Bangalore",
-    "experience": "Senior Level (5+ Yrs)",
+    "experience": null,
     "skills": [],
     "summary": "",
-    "apply_url": "https://in.linkedin.com/jobs/view/senior-technical-writer-at-equilend-4492629616",
+    "apply_url": "https://in.linkedin.com/jobs/view/hardware-documentation-management-engineer-at-capgemini-engineering-4495531116",
     "naukri_url": null,
     "source": "LinkedIn",
     "date": "2026-12-08",
-    "verified_at": "2026-12-08T00:20:11Z"
+    "verified_at": "2026-12-08T22:15:51Z"
   },
   {
-    "id": "8d140f3d",
-    "job_title": "Senior Technical Writer",
-    "company": "Guidewire Software",
-    "location": "Bangalore",
-    "experience": "5+ Yrs",
+    "id": "672c16f5",
+    "job_title": "Technical Writer II",
+    "company": "Vontier",
+    "location": "Mumbai, Maharashtra",
+    "experience": "4-7 Yrs",
     "skills": [],
     "summary": "",
-    "apply_url": "https://in.linkedin.com/jobs/view/senior-technical-writer-at-guidewire-software-4482027854",
+    "apply_url": "https://in.linkedin.com/jobs/view/technical-writer-ii-at-vontier-4499267916",
     "naukri_url": null,
     "source": "LinkedIn",
     "date": "2026-12-08",
-    "verified_at": "2026-12-08T00:20:11Z"
+    "verified_at": "2026-12-08T22:15:51Z"
+  },
+  {
+    "id": "a85173d5",
+    "job_title": "Technical Writer",
+    "company": "HONHR",
+    "location": "Bangalore",
+    "experience": "2-6 Yrs",
+    "skills": [],
+    "summary": "",
+    "apply_url": "https://in.linkedin.com/jobs/view/technical-writer-in-chennai-delhi-kolkata-mumbai-bangalore-at-honhr-4498933546?position=17&pageNum=0&refId=oWsYTekfBwYXpmVay6c9NA%3D%3D&trackingId=dDDQWu3FHBxvFyKblxHY%2BA%3D%3D",
+    "naukri_url": null,
+    "source": "LinkedIn",
+    "date": "2026-12-08",
+    "verified_at": "2026-12-08T22:15:51Z"
+  },
+  {
+    "id": "d4e04557",
+    "job_title": "Technical Writer - NSP",
+    "company": "Nokia",
+    "location": "Bangalore",
+    "experience": "10+ Yrs",
+    "skills": [],
+    "summary": "",
+    "apply_url": "https://in.linkedin.com/jobs/view/technical-writer-nsp-at-nokia-4485824030",
+    "naukri_url": null,
+    "source": "LinkedIn",
+    "date": "2026-12-08",
+    "verified_at": "2026-12-08T22:15:51Z"
   },
   {
     "id": "40d806b9",
@@ -58,7 +86,7 @@
     "naukri_url": null,
     "source": "LinkedIn",
     "date": "2026-12-08",
-    "verified_at": "2026-12-08T00:20:11Z"
+    "verified_at": "2026-12-08T22:15:51Z"
   },
   {
     "id": "28f50482",
@@ -72,21 +100,7 @@
     "naukri_url": null,
     "source": "LinkedIn",
     "date": "2026-12-08",
-    "verified_at": "2026-12-08T00:20:11Z"
-  },
-  {
-    "id": "bb7d61b7",
-    "job_title": "Manager, Technical Writer",
-    "company": "MongoDB",
-    "location": "Bangalore",
-    "experience": "2+ Yrs",
-    "skills": [],
-    "summary": "",
-    "apply_url": "https://in.linkedin.com/jobs/view/manager-technical-writer-at-mongodb-4478798439",
-    "naukri_url": null,
-    "source": "LinkedIn",
-    "date": "2026-12-08",
-    "verified_at": "2026-12-08T00:20:11Z"
+    "verified_at": "2026-12-08T22:15:51Z"
   },
   {
     "id": "34a3620e",
@@ -100,7 +114,7 @@
     "naukri_url": null,
     "source": "LinkedIn",
     "date": "2026-12-06",
-    "verified_at": "2026-12-08T00:20:11Z"
+    "verified_at": "2026-12-08T22:15:51Z"
   },
   {
     "id": "26722419",
@@ -114,7 +128,7 @@
     "naukri_url": null,
     "source": "LinkedIn",
     "date": "2026-12-06",
-    "verified_at": "2026-12-08T00:20:11Z"
+    "verified_at": "2026-12-08T22:15:51Z"
   },
   {
     "id": "b96b23dc",
@@ -128,26 +142,45 @@
     "naukri_url": null,
     "source": "LinkedIn",
     "date": "2026-12-05",
-    "verified_at": "2026-12-08T00:20:11Z"
+    "verified_at": "2026-12-08T22:15:51Z"
   },
   {
     "id": "84d86b0c",
     "job_title": "Documentation Engineer / Document Controller",
     "company": "Infosys",
-    "location": "Bangalore",
+    "location": "Bengaluru, Noida",
     "experience": "2-6 Yrs",
     "skills": [
       "Technical Documentation",
-      "Document Control",
-      "O&M Manuals",
-      "Quality Management"
+      "Contract Management",
+      "O&M Manual",
+      "Document Control"
     ],
     "summary": "",
     "apply_url": "https://www.naukri.com/job-listings-documentation-engineer-document-controller-infosys-noida-bengaluru-2-to-6-years-030625019372",
     "naukri_url": "https://www.naukri.com/job-listings-documentation-engineer-document-controller-infosys-noida-bengaluru-2-to-6-years-030625019372",
     "source": "Naukri",
     "date": "2026-12-08",
-    "verified_at": "2026-12-08T00:20:11Z"
+    "verified_at": "2026-12-08T22:15:51Z"
+  },
+  {
+    "id": "52471c87",
+    "job_title": "UX writing and Content strategy",
+    "company": "CIEL HR",
+    "location": "Hyderabad, Bengaluru, Pune",
+    "experience": "8-13 Yrs",
+    "skills": [
+      "UX Writing",
+      "Content Strategy",
+      "Conversational AI",
+      "Information Architecture"
+    ],
+    "summary": "",
+    "apply_url": "https://www.naukri.com/job-listings-ux-writing-and-content-strategy-ciel-hr-hyderabad-pune-bengaluru-8-to-13-years-241126012777",
+    "naukri_url": "https://www.naukri.com/job-listings-ux-writing-and-content-strategy-ciel-hr-hyderabad-pune-bengaluru-8-to-13-years-241126012777",
+    "source": "Naukri",
+    "date": "2026-12-08",
+    "verified_at": "2026-12-08T22:15:51Z"
   },
   {
     "id": "4c1fde9e",
@@ -166,6 +199,6 @@
     "naukri_url": "https://www.naukri.com/job-listings-senior-ux-writer-content-strategist-om-human-resource-agency-noida-6-to-11-years-130426014421",
     "source": "Naukri",
     "date": "2026-12-08",
-    "verified_at": "2026-12-08T00:20:11Z"
+    "verified_at": "2026-12-08T22:15:51Z"
   }
 ]
