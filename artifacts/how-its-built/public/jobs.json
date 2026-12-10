@@ -1,5 +1,43 @@
 [
   {
+    "id": "55e70618",
+    "job_title": "Technical Writer",
+    "company": "GE VERNOVA",
+    "location": "Bangalore",
+    "experience": "2-5 Yrs",
+    "skills": [
+      "Management",
+      "Technical writing",
+      "Maintenance",
+      "Communication skills"
+    ],
+    "summary": "",
+    "apply_url": "https://in.linkedin.com/jobs/view/technical-writer-at-ge-vernova-4489806298",
+    "naukri_url": "https://www.naukri.com/senior-technical-writer-jobs-in-singapore-seoul-bangalore-4",
+    "source": "LinkedIn + Naukri",
+    "date": "2026-12-10",
+    "verified_at": "2026-12-10T01:18:44Z"
+  },
+  {
+    "id": "1fa05bb4",
+    "job_title": "Documentation Engineer / Document Controller",
+    "company": "Infosys",
+    "location": "Bangalore",
+    "experience": "2 to 6 years",
+    "skills": [
+      "Technical Documentation",
+      "Document Control",
+      "O&M Manual Preparation",
+      "Stakeholder Management"
+    ],
+    "summary": "",
+    "apply_url": "https://in.linkedin.com/jobs/view/senior-technical-author-at-infosys-4473848997",
+    "naukri_url": "https://www.naukri.com/job-listings-documentation-engineer-document-controller-infosys-noida-bengaluru-2-to-6-years-030625019372",
+    "source": "LinkedIn + Naukri",
+    "date": "2026-12-10",
+    "verified_at": "2026-12-10T01:18:44Z"
+  },
+  {
     "id": "3df20818",
     "job_title": "Senior Technical Writer",
     "company": "Okta",
@@ -16,21 +54,49 @@
     "naukri_url": "https://www.naukri.com/senior-technical-writer-jobs-in-bangalore-bengaluru-karnataka",
     "source": "LinkedIn + Naukri",
     "date": "2026-12-06",
-    "verified_at": "2026-12-08T22:15:51Z"
+    "verified_at": "2026-12-10T01:18:44Z"
   },
   {
-    "id": "3f181492",
-    "job_title": "Hardware Documentation Management Engineer",
-    "company": "Capgemini Engineering",
+    "id": "2ebdf3e6",
+    "job_title": "Senior Technical Writer",
+    "company": "AgileEngine",
+    "location": "Bangalore North Rural, Karnataka",
+    "experience": "Senior Level (5+ Yrs)",
+    "skills": [],
+    "summary": "",
+    "apply_url": "https://in.linkedin.com/jobs/view/senior-technical-writer-id94768-at-agileengine-4500004471",
+    "naukri_url": null,
+    "source": "LinkedIn",
+    "date": "2026-12-10",
+    "verified_at": "2026-12-10T01:18:44Z"
+  },
+  {
+    "id": "33e5c026",
+    "job_title": "Analyst—Information Developer / Technical Writer",
+    "company": "Nasdaq",
     "location": "Bangalore",
     "experience": null,
     "skills": [],
     "summary": "",
-    "apply_url": "https://in.linkedin.com/jobs/view/hardware-documentation-management-engineer-at-capgemini-engineering-4495531116",
+    "apply_url": "https://in.linkedin.com/jobs/view/analyst%E2%80%94information-developer-technical-writer-at-nasdaq-4427500554",
     "naukri_url": null,
     "source": "LinkedIn",
-    "date": "2026-12-08",
-    "verified_at": "2026-12-08T22:15:51Z"
+    "date": "2026-12-10",
+    "verified_at": "2026-12-10T01:18:44Z"
+  },
+  {
+    "id": "c565c22a",
+    "job_title": "Technical Writer",
+    "company": "Nokia",
+    "location": "Bangalore",
+    "experience": "5-6 Yrs",
+    "skills": [],
+    "summary": "",
+    "apply_url": "https://in.linkedin.com/jobs/view/technical-writer-at-nokia-4461893412",
+    "naukri_url": null,
+    "source": "LinkedIn",
+    "date": "2026-12-10",
+    "verified_at": "2026-12-10T01:18:44Z"
   },
   {
     "id": "672c16f5",
@@ -43,8 +109,50 @@
     "apply_url": "https://in.linkedin.com/jobs/view/technical-writer-ii-at-vontier-4499267916",
     "naukri_url": null,
     "source": "LinkedIn",
+    "date": "2026-12-10",
+    "verified_at": "2026-12-10T01:18:44Z"
+  },
+  {
+    "id": "d4e04557",
+    "job_title": "Technical Writer - NSP",
+    "company": "Nokia",
+    "location": "Bangalore",
+    "experience": "10+ Yrs",
+    "skills": [],
+    "summary": "",
+    "apply_url": "https://in.linkedin.com/jobs/view/technical-writer-nsp-at-nokia-4485824030",
+    "naukri_url": null,
+    "source": "LinkedIn",
+    "date": "2026-12-10",
+    "verified_at": "2026-12-10T01:18:44Z"
+  },
+  {
+    "id": "73430ae1",
+    "job_title": "UX Writer",
+    "company": "Angel One",
+    "location": "Bangalore",
+    "experience": "3 Yrs",
+    "skills": [],
+    "summary": "",
+    "apply_url": "https://in.linkedin.com/jobs/view/ux-writer-at-angel-one-4497947113",
+    "naukri_url": null,
+    "source": "LinkedIn",
+    "date": "2026-12-10",
+    "verified_at": "2026-12-10T01:18:44Z"
+  },
+  {
+    "id": "3f181492",
+    "job_title": "Hardware Documentation Management Engineer",
+    "company": "Capgemini Engineering",
+    "location": "Bangalore",
+    "experience": "1-3 Yrs",
+    "skills": [],
+    "summary": "",
+    "apply_url": "https://in.linkedin.com/jobs/view/hardware-documentation-management-engineer-at-capgemini-engineering-4495531116",
+    "naukri_url": null,
+    "source": "LinkedIn",
     "date": "2026-12-08",
-    "verified_at": "2026-12-08T22:15:51Z"
+    "verified_at": "2026-12-10T01:18:44Z"
   },
   {
     "id": "a85173d5",
@@ -58,21 +166,7 @@
     "naukri_url": null,
     "source": "LinkedIn",
     "date": "2026-12-08",
-    "verified_at": "2026-12-08T22:15:51Z"
-  },
-  {
-    "id": "d4e04557",
-    "job_title": "Technical Writer - NSP",
-    "company": "Nokia",
-    "location": "Bangalore",
-    "experience": "10+ Yrs",
-    "skills": [],
-    "summary": "",
-    "apply_url": "https://in.linkedin.com/jobs/view/technical-writer-nsp-at-nokia-4485824030",
-    "naukri_url": null,
-    "source": "LinkedIn",
-    "date": "2026-12-08",
-    "verified_at": "2026-12-08T22:15:51Z"
+    "verified_at": "2026-12-10T01:18:44Z"
   },
   {
     "id": "40d806b9",
@@ -86,7 +180,7 @@
     "naukri_url": null,
     "source": "LinkedIn",
     "date": "2026-12-08",
-    "verified_at": "2026-12-08T22:15:51Z"
+    "verified_at": "2026-12-10T01:18:44Z"
   },
   {
     "id": "28f50482",
@@ -100,7 +194,7 @@
     "naukri_url": null,
     "source": "LinkedIn",
     "date": "2026-12-08",
-    "verified_at": "2026-12-08T22:15:51Z"
+    "verified_at": "2026-12-10T01:18:44Z"
   },
   {
     "id": "34a3620e",
@@ -114,7 +208,7 @@
     "naukri_url": null,
     "source": "LinkedIn",
     "date": "2026-12-06",
-    "verified_at": "2026-12-08T22:15:51Z"
+    "verified_at": "2026-12-10T01:18:44Z"
   },
   {
     "id": "26722419",
@@ -128,77 +222,6 @@
     "naukri_url": null,
     "source": "LinkedIn",
     "date": "2026-12-06",
-    "verified_at": "2026-12-08T22:15:51Z"
-  },
-  {
-    "id": "b96b23dc",
-    "job_title": "Staff Technical Writer",
-    "company": "Fivetran",
-    "location": "Bangalore",
-    "experience": "8+ Yrs",
-    "skills": [],
-    "summary": "",
-    "apply_url": "https://in.linkedin.com/jobs/view/staff-technical-writer-at-fivetran-4479046315",
-    "naukri_url": null,
-    "source": "LinkedIn",
-    "date": "2026-12-05",
-    "verified_at": "2026-12-08T22:15:51Z"
-  },
-  {
-    "id": "84d86b0c",
-    "job_title": "Documentation Engineer / Document Controller",
-    "company": "Infosys",
-    "location": "Bengaluru, Noida",
-    "experience": "2-6 Yrs",
-    "skills": [
-      "Technical Documentation",
-      "Contract Management",
-      "O&M Manual",
-      "Document Control"
-    ],
-    "summary": "",
-    "apply_url": "https://www.naukri.com/job-listings-documentation-engineer-document-controller-infosys-noida-bengaluru-2-to-6-years-030625019372",
-    "naukri_url": "https://www.naukri.com/job-listings-documentation-engineer-document-controller-infosys-noida-bengaluru-2-to-6-years-030625019372",
-    "source": "Naukri",
-    "date": "2026-12-08",
-    "verified_at": "2026-12-08T22:15:51Z"
-  },
-  {
-    "id": "52471c87",
-    "job_title": "UX writing and Content strategy",
-    "company": "CIEL HR",
-    "location": "Hyderabad, Bengaluru, Pune",
-    "experience": "8-13 Yrs",
-    "skills": [
-      "UX Writing",
-      "Content Strategy",
-      "Conversational AI",
-      "Information Architecture"
-    ],
-    "summary": "",
-    "apply_url": "https://www.naukri.com/job-listings-ux-writing-and-content-strategy-ciel-hr-hyderabad-pune-bengaluru-8-to-13-years-241126012777",
-    "naukri_url": "https://www.naukri.com/job-listings-ux-writing-and-content-strategy-ciel-hr-hyderabad-pune-bengaluru-8-to-13-years-241126012777",
-    "source": "Naukri",
-    "date": "2026-12-08",
-    "verified_at": "2026-12-08T22:15:51Z"
-  },
-  {
-    "id": "4c1fde9e",
-    "job_title": "Senior UX Writer - Content Strategist",
-    "company": "OM Human Resource Agency",
-    "location": "Bangalore",
-    "experience": "4-8 Yrs",
-    "skills": [
-      "UX Writing",
-      "Content Strategy",
-      "User Research",
-      "Copywriting"
-    ],
-    "summary": "",
-    "apply_url": "https://www.naukri.com/job-listings-senior-ux-writer-content-strategist-om-human-resource-agency-noida-6-to-11-years-130426014421",
-    "naukri_url": "https://www.naukri.com/job-listings-senior-ux-writer-content-strategist-om-human-resource-agency-noida-6-to-11-years-130426014421",
-    "source": "Naukri",
-    "date": "2026-12-08",
-    "verified_at": "2026-12-08T22:15:51Z"
+    "verified_at": "2026-12-10T01:18:44Z"
   }
 ]
