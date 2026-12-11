@@ -3,20 +3,20 @@
     "id": "55e70618",
     "job_title": "Technical Writer",
     "company": "GE VERNOVA",
-    "location": "Bangalore",
+    "location": "Hybrid - Bengaluru",
     "experience": "2-5 Yrs",
     "skills": [
-      "Management",
       "Technical writing",
-      "Maintenance",
-      "Communication skills"
+      "API Documentation",
+      "Technical documentation",
+      "XML"
     ],
     "summary": "",
     "apply_url": "https://in.linkedin.com/jobs/view/technical-writer-at-ge-vernova-4489806298",
-    "naukri_url": "https://www.naukri.com/senior-technical-writer-jobs-in-singapore-seoul-bangalore-4",
+    "naukri_url": "https://www.naukri.com/lead-technical-writer-jobs-in-bangalore-bengaluru",
     "source": "LinkedIn + Naukri",
-    "date": "2026-12-10",
-    "verified_at": "2026-12-10T01:18:44Z"
+    "date": "2026-12-11",
+    "verified_at": "2026-12-11T04:06:54Z"
   },
   {
     "id": "1fa05bb4",
@@ -35,26 +35,77 @@
     "naukri_url": "https://www.naukri.com/job-listings-documentation-engineer-document-controller-infosys-noida-bengaluru-2-to-6-years-030625019372",
     "source": "LinkedIn + Naukri",
     "date": "2026-12-10",
-    "verified_at": "2026-12-10T01:18:44Z"
+    "verified_at": "2026-12-11T04:06:54Z"
   },
   {
-    "id": "3df20818",
-    "job_title": "Senior Technical Writer",
-    "company": "Okta",
+    "id": "28e63d2d",
+    "job_title": "Documentation Expert",
+    "company": "Quest Global",
     "location": "Bangalore",
-    "experience": "4-9 Yrs",
-    "skills": [
-      "Writing",
-      "Intelligence",
-      "Tools",
-      "Machine learning"
-    ],
+    "experience": "25 Yrs",
+    "skills": [],
     "summary": "",
-    "apply_url": "https://in.linkedin.com/jobs/view/documentation-tools-manager-at-okta-4449825866",
-    "naukri_url": "https://www.naukri.com/senior-technical-writer-jobs-in-bangalore-bengaluru-karnataka",
-    "source": "LinkedIn + Naukri",
-    "date": "2026-12-06",
-    "verified_at": "2026-12-10T01:18:44Z"
+    "apply_url": "https://in.linkedin.com/jobs/view/documentation-expert-at-quest-global-4496984660",
+    "naukri_url": null,
+    "source": "LinkedIn",
+    "date": "2026-12-11",
+    "verified_at": "2026-12-11T04:06:54Z"
+  },
+  {
+    "id": "33507b0c",
+    "job_title": "Technical Documentation Specialist",
+    "company": "OptikPrecision",
+    "location": "Bangalore Urban district",
+    "experience": "2-6 Yrs",
+    "skills": [],
+    "summary": "",
+    "apply_url": "https://in.linkedin.com/jobs/view/technical-documentation-specialist-at-optikprecision-4462911867",
+    "naukri_url": null,
+    "source": "LinkedIn",
+    "date": "2026-12-11",
+    "verified_at": "2026-12-11T04:06:54Z"
+  },
+  {
+    "id": "673692f3",
+    "job_title": "Senior Technical Writer II",
+    "company": "Couchbase",
+    "location": "Bangalore",
+    "experience": "Senior Level (5+ Yrs)",
+    "skills": [],
+    "summary": "",
+    "apply_url": "https://in.linkedin.com/jobs/view/senior-technical-writer-ii-at-couchbase-4499385152",
+    "naukri_url": null,
+    "source": "LinkedIn",
+    "date": "2026-12-11",
+    "verified_at": "2026-12-11T04:06:54Z"
+  },
+  {
+    "id": "d4e04557",
+    "job_title": "Technical Writer - NSP",
+    "company": "Nokia",
+    "location": "Bangalore",
+    "experience": "10+ Yrs",
+    "skills": [],
+    "summary": "",
+    "apply_url": "https://in.linkedin.com/jobs/view/technical-writer-nsp-at-nokia-4485824030",
+    "naukri_url": null,
+    "source": "LinkedIn",
+    "date": "2026-12-11",
+    "verified_at": "2026-12-11T04:06:54Z"
+  },
+  {
+    "id": "c565c22a",
+    "job_title": "Technical Writer",
+    "company": "Nokia",
+    "location": "Bangalore",
+    "experience": "5-6 Yrs",
+    "skills": [],
+    "summary": "",
+    "apply_url": "https://in.linkedin.com/jobs/view/technical-writer-at-nokia-4461893412",
+    "naukri_url": null,
+    "source": "LinkedIn",
+    "date": "2026-12-11",
+    "verified_at": "2026-12-11T04:06:54Z"
   },
   {
     "id": "2ebdf3e6",
@@ -68,7 +119,7 @@
     "naukri_url": null,
     "source": "LinkedIn",
     "date": "2026-12-10",
-    "verified_at": "2026-12-10T01:18:44Z"
+    "verified_at": "2026-12-11T04:06:54Z"
   },
   {
     "id": "33e5c026",
@@ -82,21 +133,7 @@
     "naukri_url": null,
     "source": "LinkedIn",
     "date": "2026-12-10",
-    "verified_at": "2026-12-10T01:18:44Z"
-  },
-  {
-    "id": "c565c22a",
-    "job_title": "Technical Writer",
-    "company": "Nokia",
-    "location": "Bangalore",
-    "experience": "5-6 Yrs",
-    "skills": [],
-    "summary": "",
-    "apply_url": "https://in.linkedin.com/jobs/view/technical-writer-at-nokia-4461893412",
-    "naukri_url": null,
-    "source": "LinkedIn",
-    "date": "2026-12-10",
-    "verified_at": "2026-12-10T01:18:44Z"
+    "verified_at": "2026-12-11T04:06:54Z"
   },
   {
     "id": "672c16f5",
@@ -110,21 +147,7 @@
     "naukri_url": null,
     "source": "LinkedIn",
     "date": "2026-12-10",
-    "verified_at": "2026-12-10T01:18:44Z"
-  },
-  {
-    "id": "d4e04557",
-    "job_title": "Technical Writer - NSP",
-    "company": "Nokia",
-    "location": "Bangalore",
-    "experience": "10+ Yrs",
-    "skills": [],
-    "summary": "",
-    "apply_url": "https://in.linkedin.com/jobs/view/technical-writer-nsp-at-nokia-4485824030",
-    "naukri_url": null,
-    "source": "LinkedIn",
-    "date": "2026-12-10",
-    "verified_at": "2026-12-10T01:18:44Z"
+    "verified_at": "2026-12-11T04:06:54Z"
   },
   {
     "id": "73430ae1",
@@ -138,7 +161,7 @@
     "naukri_url": null,
     "source": "LinkedIn",
     "date": "2026-12-10",
-    "verified_at": "2026-12-10T01:18:44Z"
+    "verified_at": "2026-12-11T04:06:54Z"
   },
   {
     "id": "3f181492",
@@ -152,7 +175,7 @@
     "naukri_url": null,
     "source": "LinkedIn",
     "date": "2026-12-08",
-    "verified_at": "2026-12-10T01:18:44Z"
+    "verified_at": "2026-12-11T04:06:54Z"
   },
   {
     "id": "a85173d5",
@@ -166,7 +189,7 @@
     "naukri_url": null,
     "source": "LinkedIn",
     "date": "2026-12-08",
-    "verified_at": "2026-12-10T01:18:44Z"
+    "verified_at": "2026-12-11T04:06:54Z"
   },
   {
     "id": "40d806b9",
@@ -180,7 +203,7 @@
     "naukri_url": null,
     "source": "LinkedIn",
     "date": "2026-12-08",
-    "verified_at": "2026-12-10T01:18:44Z"
+    "verified_at": "2026-12-11T04:06:54Z"
   },
   {
     "id": "28f50482",
@@ -194,34 +217,6 @@
     "naukri_url": null,
     "source": "LinkedIn",
     "date": "2026-12-08",
-    "verified_at": "2026-12-10T01:18:44Z"
-  },
-  {
-    "id": "34a3620e",
-    "job_title": "Sr. Content Writer",
-    "company": "Sprinklr",
-    "location": "Bangalore",
-    "experience": "5-8 Yrs",
-    "skills": [],
-    "summary": "",
-    "apply_url": "https://in.linkedin.com/jobs/view/sr-content-writer-at-sprinklr-4462871329?refId=N6qi044sm2yaZTeKIvlDog%3D%3D&trackingId=zEvT0vEdeDB4fPAmkxvRlA%3D%3D",
-    "naukri_url": null,
-    "source": "LinkedIn",
-    "date": "2026-12-06",
-    "verified_at": "2026-12-10T01:18:44Z"
-  },
-  {
-    "id": "26722419",
-    "job_title": "Content Systems Engineer, Technical Documentation",
-    "company": "Glean",
-    "location": "Bangalore",
-    "experience": "8-10 Yrs",
-    "skills": [],
-    "summary": "",
-    "apply_url": "https://in.linkedin.com/jobs/view/content-systems-engineer-technical-documentation-at-glean-4473860354",
-    "naukri_url": null,
-    "source": "LinkedIn",
-    "date": "2026-12-06",
-    "verified_at": "2026-12-10T01:18:44Z"
+    "verified_at": "2026-12-11T04:06:54Z"
   }
 ]
