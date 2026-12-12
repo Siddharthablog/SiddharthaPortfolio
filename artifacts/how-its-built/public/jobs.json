@@ -1,22 +1,17 @@
 [
   {
-    "id": "55e70618",
+    "id": "8449489d",
     "job_title": "Technical Writer",
-    "company": "GE VERNOVA",
-    "location": "Hybrid - Bengaluru",
-    "experience": "2-5 Yrs",
-    "skills": [
-      "Technical writing",
-      "API Documentation",
-      "Technical documentation",
-      "XML"
-    ],
+    "company": "HCLTech",
+    "location": "Chennai, Bengaluru",
+    "experience": "6 Yrs",
+    "skills": [],
     "summary": "",
-    "apply_url": "https://in.linkedin.com/jobs/view/technical-writer-at-ge-vernova-4489806298",
-    "naukri_url": "https://www.naukri.com/lead-technical-writer-jobs-in-bangalore-bengaluru",
+    "apply_url": "https://in.linkedin.com/jobs/view/technical-writer-at-hcltech-4490876039",
+    "naukri_url": "https://www.naukri.com/senior-technical-writer-jobs-in-bangalore-bengaluru-and-karnataka",
     "source": "LinkedIn + Naukri",
-    "date": "2026-12-11",
-    "verified_at": "2026-12-11T04:06:54Z"
+    "date": "2026-12-12",
+    "verified_at": "2026-12-12T03:59:28Z"
   },
   {
     "id": "1fa05bb4",
@@ -35,21 +30,7 @@
     "naukri_url": "https://www.naukri.com/job-listings-documentation-engineer-document-controller-infosys-noida-bengaluru-2-to-6-years-030625019372",
     "source": "LinkedIn + Naukri",
     "date": "2026-12-10",
-    "verified_at": "2026-12-11T04:06:54Z"
-  },
-  {
-    "id": "28e63d2d",
-    "job_title": "Documentation Expert",
-    "company": "Quest Global",
-    "location": "Bangalore",
-    "experience": "25 Yrs",
-    "skills": [],
-    "summary": "",
-    "apply_url": "https://in.linkedin.com/jobs/view/documentation-expert-at-quest-global-4496984660",
-    "naukri_url": null,
-    "source": "LinkedIn",
-    "date": "2026-12-11",
-    "verified_at": "2026-12-11T04:06:54Z"
+    "verified_at": "2026-12-12T03:59:28Z"
   },
   {
     "id": "33507b0c",
@@ -62,8 +43,36 @@
     "apply_url": "https://in.linkedin.com/jobs/view/technical-documentation-specialist-at-optikprecision-4462911867",
     "naukri_url": null,
     "source": "LinkedIn",
-    "date": "2026-12-11",
-    "verified_at": "2026-12-11T04:06:54Z"
+    "date": "2026-12-12",
+    "verified_at": "2026-12-12T03:59:28Z"
+  },
+  {
+    "id": "55e70618",
+    "job_title": "Technical Writer",
+    "company": "GE Vernova",
+    "location": "Bangalore",
+    "experience": "5 Yrs",
+    "skills": [],
+    "summary": "",
+    "apply_url": "https://in.linkedin.com/jobs/view/technical-writer-at-ge-vernova-4489806298",
+    "naukri_url": null,
+    "source": "LinkedIn",
+    "date": "2026-12-12",
+    "verified_at": "2026-12-12T03:59:28Z"
+  },
+  {
+    "id": "73430ae1",
+    "job_title": "UX Writer",
+    "company": "Angel One",
+    "location": "Bangalore",
+    "experience": "3 Yrs",
+    "skills": [],
+    "summary": "",
+    "apply_url": "https://in.linkedin.com/jobs/view/ux-writer-at-angel-one-4497947113",
+    "naukri_url": null,
+    "source": "LinkedIn",
+    "date": "2026-12-12",
+    "verified_at": "2026-12-12T03:59:28Z"
   },
   {
     "id": "673692f3",
@@ -77,35 +86,7 @@
     "naukri_url": null,
     "source": "LinkedIn",
     "date": "2026-12-11",
-    "verified_at": "2026-12-11T04:06:54Z"
-  },
-  {
-    "id": "d4e04557",
-    "job_title": "Technical Writer - NSP",
-    "company": "Nokia",
-    "location": "Bangalore",
-    "experience": "10+ Yrs",
-    "skills": [],
-    "summary": "",
-    "apply_url": "https://in.linkedin.com/jobs/view/technical-writer-nsp-at-nokia-4485824030",
-    "naukri_url": null,
-    "source": "LinkedIn",
-    "date": "2026-12-11",
-    "verified_at": "2026-12-11T04:06:54Z"
-  },
-  {
-    "id": "c565c22a",
-    "job_title": "Technical Writer",
-    "company": "Nokia",
-    "location": "Bangalore",
-    "experience": "5-6 Yrs",
-    "skills": [],
-    "summary": "",
-    "apply_url": "https://in.linkedin.com/jobs/view/technical-writer-at-nokia-4461893412",
-    "naukri_url": null,
-    "source": "LinkedIn",
-    "date": "2026-12-11",
-    "verified_at": "2026-12-11T04:06:54Z"
+    "verified_at": "2026-12-12T03:59:28Z"
   },
   {
     "id": "2ebdf3e6",
@@ -119,7 +100,7 @@
     "naukri_url": null,
     "source": "LinkedIn",
     "date": "2026-12-10",
-    "verified_at": "2026-12-11T04:06:54Z"
+    "verified_at": "2026-12-12T03:59:28Z"
   },
   {
     "id": "33e5c026",
@@ -133,7 +114,7 @@
     "naukri_url": null,
     "source": "LinkedIn",
     "date": "2026-12-10",
-    "verified_at": "2026-12-11T04:06:54Z"
+    "verified_at": "2026-12-12T03:59:28Z"
   },
   {
     "id": "672c16f5",
@@ -147,21 +128,7 @@
     "naukri_url": null,
     "source": "LinkedIn",
     "date": "2026-12-10",
-    "verified_at": "2026-12-11T04:06:54Z"
-  },
-  {
-    "id": "73430ae1",
-    "job_title": "UX Writer",
-    "company": "Angel One",
-    "location": "Bangalore",
-    "experience": "3 Yrs",
-    "skills": [],
-    "summary": "",
-    "apply_url": "https://in.linkedin.com/jobs/view/ux-writer-at-angel-one-4497947113",
-    "naukri_url": null,
-    "source": "LinkedIn",
-    "date": "2026-12-10",
-    "verified_at": "2026-12-11T04:06:54Z"
+    "verified_at": "2026-12-12T03:59:28Z"
   },
   {
     "id": "3f181492",
@@ -175,7 +142,7 @@
     "naukri_url": null,
     "source": "LinkedIn",
     "date": "2026-12-08",
-    "verified_at": "2026-12-11T04:06:54Z"
+    "verified_at": "2026-12-12T03:59:28Z"
   },
   {
     "id": "a85173d5",
@@ -189,7 +156,7 @@
     "naukri_url": null,
     "source": "LinkedIn",
     "date": "2026-12-08",
-    "verified_at": "2026-12-11T04:06:54Z"
+    "verified_at": "2026-12-12T03:59:28Z"
   },
   {
     "id": "40d806b9",
@@ -203,7 +170,7 @@
     "naukri_url": null,
     "source": "LinkedIn",
     "date": "2026-12-08",
-    "verified_at": "2026-12-11T04:06:54Z"
+    "verified_at": "2026-12-12T03:59:28Z"
   },
   {
     "id": "28f50482",
@@ -217,6 +184,25 @@
     "naukri_url": null,
     "source": "LinkedIn",
     "date": "2026-12-08",
-    "verified_at": "2026-12-11T04:06:54Z"
+    "verified_at": "2026-12-12T03:59:28Z"
+  },
+  {
+    "id": "e81ad4c4",
+    "job_title": "Technical Writer",
+    "company": "Nexturn",
+    "location": "Bangalore",
+    "experience": "6-8 Yrs",
+    "skills": [
+      "Technical Documentation",
+      "DITA",
+      "ServiceNow",
+      "Product Management"
+    ],
+    "summary": "",
+    "apply_url": "https://www.naukri.com/job-listings-technical-writer-nexturn-bengaluru-6-to-8-years-031226026092",
+    "naukri_url": "https://www.naukri.com/job-listings-technical-writer-nexturn-bengaluru-6-to-8-years-031226026092",
+    "source": "Naukri",
+    "date": "2026-12-12",
+    "verified_at": "2026-12-12T03:59:28Z"
   }
 ]
