@@ -1,39 +1,39 @@
 [
   {
-    "id": "2a8ad964",
-    "title": "Best AI Tools for Technical Writers in 2026: Docs, Diagrams & API Docs | AISO Tools",
-    "summary": "A 2026 roundup identifies top AI writing assistants (Claude, ChatGPT) and complementary tools for API docs, user guides, and living code documentation, outlining their features and pricing. It helps documentation teams quickly select AI solutions that boost productivity, ensure consistency, and automate content generation across various doc types.",
-    "source": "Aisotools",
-    "url": "https://aisotools.com/blog/best-ai-tools-for-technical-writers-2026",
+    "id": "e197e89e",
+    "title": "Best AI Tools for Technical Writing in 2026 | HappySupport",
+    "summary": "The article ranks the top AI tools for technical writing in 2026, highlighting Claude AI, Document360 with Eddy AI, and others for drafting, restructuring, and content governance. It matters because these tools help documentation teams automate authoring, improve clarity, and maintain up‑to‑date, structured docs with less manual effort.",
+    "source": "Happysupport",
+    "url": "https://happysupport.ai/blog/ai-tools-for-technical-writing",
     "tag": "AI Docs",
-    "date": "2026-12-12"
+    "date": "2026-12-13"
+  },
+  {
+    "id": "c7c85e86",
+    "title": "AI for Technical Writing & Documentation: 2026 Guide | SCAND",
+    "summary": "In 2026, MadCap Flare, Paligo, and Oxygen XML added AI assistants that draft, rewrite, summarize, translate, and generate DITA content directly within their platforms. This lets documentation teams accelerate authoring, maintain consistency, and cut localization effort, freeing writers to focus on higher‑value tasks.",
+    "source": "Scand",
+    "url": "https://scand.com/company/blog/ai-for-technical-documentation",
+    "tag": "AI Docs",
+    "date": "2026-12-13"
   },
   {
     "id": "ccd39a2a",
     "title": "API Documentation: OpenAPI vs AsyncAPI 2026 | APIScout",
-    "summary": "The article compares OpenAPI 3.1.1 and AsyncAPI 3.0.0 and outlines best‑practice guidelines for API documentation, including quick‑start examples, real code snippets, error handling, changelogs, SDKs, and authentication guides. It helps technical writers choose the right spec, structure docs for developers, and adopt practices that improve usability and maintenance of API docs.",
+    "summary": "The article compares OpenAPI 3.1.1 and AsyncAPI 3.0.0 specifications and outlines practical API documentation best‑practice guidelines such as quick‑start examples, real code samples, error handling, changelogs, SDKs, and authentication guides. It helps technical writers create clearer, more usable API docs and align contract‑first design with developer‑focused content.",
     "source": "Apiscout",
     "url": "https://apiscout.dev/guides/api-documentation-openapi-vs-asyncapi-2026",
     "tag": "API Standards",
-    "date": "2026-12-12"
-  },
-  {
-    "id": "c0074ae2",
-    "title": "API Documentation Best Practices (2026 Guide) | Post For Success",
-    "summary": "The 2026 API Documentation Best Practices guide outlines using a single OpenAPI/AsyncAPI spec to auto‑generate reference docs and includes a checklist covering getting started, auth, endpoints, errors,",
-    "source": "Postforsuccess",
-    "url": "https://postforsuccess.com/api-documentation-best-practices",
-    "tag": "API Standards",
-    "date": "2026-12-12"
+    "date": "2026-12-13"
   },
   {
     "id": "f500e522",
     "title": "6 Reasons to Use DITA XML for Your Technical Documentation.",
-    "summary": "An article outlines six reasons to adopt DITA XML for technical documentation. It highlights DITA’s content reuse, single-sourcing, and modularity, helping writers reduce maintenance effort, cut translation costs, and improve consistency.",
+    "summary": "An article outlines six reasons to adopt DITA XML for technical documentation, highlighting its XML‑based, topic‑oriented architecture and content‑reuse capabilities. It matters because DITA enables single‑sourcing, reduces maintenance and translation costs, and supports scalable, adaptable content creation for writers.",
     "source": "Unistra",
     "url": "https://mastertcloc.unistra.fr/2024/04/26/dita-xml-documentation-reasons",
     "tag": "DITA & Structured Content",
-    "date": "2026-12-12"
+    "date": "2026-12-13"
   },
   {
     "id": "09dca856",
@@ -42,42 +42,42 @@
     "source": "Heretto",
     "url": "https://www.heretto.com/dita",
     "tag": "DITA & Structured Content",
-    "date": "2026-12-12"
+    "date": "2026-12-13"
   },
   {
     "id": "9062e864",
     "title": "Docs as Code for Technical Writers: The Complete Guide (2026)",
-    "summary": "The guide presents a complete Docs-as-Code workflow for writers, detailing editor setup, package managers, static site generators, YAML configuration, Git usage, and CI/CD pipelines to automatically build and deploy documentation. This matters because it lets documentation teams keep content synchronized with code, improve collaboration, and streamline publishing through automation.",
+    "summary": "A new comprehensive guide outlines how technical writers can adopt a Docs-as-Code workflow, covering tools, setup steps, and CI/CD automation. It enables documentation teams to keep docs in sync with code, improve collaboration, and streamline publishing.",
     "source": "Adoc-studio",
     "url": "https://www.adoc-studio.app/blog/docs-as-code",
     "tag": "DevOps & CI/CD",
-    "date": "2026-12-12"
+    "date": "2026-12-13"
   },
   {
     "id": "6385e7ab",
     "title": "Docs-as-Code in 2026: The Complete Guide | Unmarkdown™ Blog",
-    "summary": "The Unmarkdown blog released a comprehensive 2026 guide on docs-as-code, detailing current tooling and a sample GitHub Actions workflow that builds and deploys documentation on each push. This helps documentation teams adopt software‑development practices—version control, pull‑request reviews, and automated CI/CD—to streamline authoring, testing, and publishing.",
+    "summary": "A new comprehensive guide to Docs-as-Code in 2026 was published, detailing modern practices such as Markdown, Git, pull‑request reviews, and CI/CD pipelines for documentation. It demonstrates how adopting software‑development workflows can boost version control, collaboration, and automated publishing, directly benefiting technical writers and documentation teams.",
     "source": "Unmarkdown",
     "url": "https://unmarkdown.com/blog/docs-as-code-2026",
     "tag": "DevOps & CI/CD",
-    "date": "2026-12-12"
+    "date": "2026-12-13"
   },
   {
-    "id": "54cbf383",
-    "title": "8 best technical documentation software tools in 2026 | GitBook Blog",
-    "summary": "The GitBook blog published a roundup of the eight top technical documentation software tools for 2026, highlighting platforms like MadCap Flare, Docusaurus, and MkDocs. It gives writers and doc teams a curated comparison to choose tools that fit large structured content, engineering‑led open‑source sites, or lightweight Markdown‑based workflows.",
-    "source": "Gitbook",
-    "url": "https://www.gitbook.com/blog/best-technical-documentation-tools",
+    "id": "24395916",
+    "title": "Become a Remote Technical Writer in 2026 | RemoGrid",
+    "summary": "The article outlines the key skills and tools—static site generators, DITA editors, and wiki platforms—that remote technical writers should master in 2026. It helps documentation teams prioritize the right tooling and competencies to produce modern, docs‑as‑code content efficiently.",
+    "source": "Remogrid",
+    "url": "https://www.remogrid.com/blog/remote-work/how-to-become-a-remote-technical-writer-2026",
     "tag": "Dev Tools",
-    "date": "2026-12-12"
+    "date": "2026-12-13"
   },
   {
-    "id": "9b0cf3ee",
-    "title": "12 Simple Static Site Generators to Power Your Website in 2026 - JekyllPad Blog",
-    "summary": "The blog post surveys twelve static site generators for 2026, spotlighting tools like MkDocs and Pelican as simple, Python‑friendly options for building documentation sites. This gives technical writers a curated comparison to pick generators that offer low‑setup, searchable, version‑ready docs without heavyweight frameworks.",
-    "source": "Jekyllpad",
-    "url": "https://www.jekyllpad.com/blog/simple-static-site-generators",
+    "id": "da2d2448",
+    "title": "Best Software Documentation Platforms for Technical Writers in 2026 - DragGAN AI Tool",
+    "summary": "The article highlights Docusaurus as a leading 2026 documentation platform, emphasizing its static‑site generation, Markdown, Git, and CI/CD integration. This matters because it enables technical writers to work closely with developers, customize sites, manage versioned docs, and streamline publishing within existing code workflows.",
+    "source": "Dragganaitool",
+    "url": "https://dragganaitool.com/best-software-documentation-platforms-for-technical-writers-in-2026",
     "tag": "Dev Tools",
-    "date": "2026-12-12"
+    "date": "2026-12-13"
   }
 ]
