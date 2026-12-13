@@ -1,19 +1,5 @@
 [
   {
-    "id": "8449489d",
-    "job_title": "Technical Writer",
-    "company": "HCLTech",
-    "location": "Chennai, Bengaluru",
-    "experience": "6 Yrs",
-    "skills": [],
-    "summary": "",
-    "apply_url": "https://in.linkedin.com/jobs/view/technical-writer-at-hcltech-4490876039",
-    "naukri_url": "https://www.naukri.com/senior-technical-writer-jobs-in-bangalore-bengaluru-and-karnataka",
-    "source": "LinkedIn + Naukri",
-    "date": "2026-12-12",
-    "verified_at": "2026-12-12T03:59:28Z"
-  },
-  {
     "id": "1fa05bb4",
     "job_title": "Documentation Engineer / Document Controller",
     "company": "Infosys",
@@ -30,21 +16,35 @@
     "naukri_url": "https://www.naukri.com/job-listings-documentation-engineer-document-controller-infosys-noida-bengaluru-2-to-6-years-030625019372",
     "source": "LinkedIn + Naukri",
     "date": "2026-12-10",
-    "verified_at": "2026-12-12T03:59:28Z"
+    "verified_at": "2026-12-13T02:35:29Z"
   },
   {
-    "id": "33507b0c",
-    "job_title": "Technical Documentation Specialist",
-    "company": "OptikPrecision",
-    "location": "Bangalore Urban district",
+    "id": "09029809",
+    "job_title": "Technical Writer",
+    "company": "Job Alerts_Services",
+    "location": "Bangalore",
     "experience": "2-6 Yrs",
     "skills": [],
     "summary": "",
-    "apply_url": "https://in.linkedin.com/jobs/view/technical-documentation-specialist-at-optikprecision-4462911867",
+    "apply_url": "https://in.linkedin.com/jobs/view/technical-writer-at-job-alerts-services-4446964912",
     "naukri_url": null,
     "source": "LinkedIn",
-    "date": "2026-12-12",
-    "verified_at": "2026-12-12T03:59:28Z"
+    "date": "2026-12-13",
+    "verified_at": "2026-12-13T02:35:29Z"
+  },
+  {
+    "id": "2d422f33",
+    "job_title": "Senior Specialist Technical Writer",
+    "company": "Infineon Technologies",
+    "location": "Bengaluru East, Karnataka",
+    "experience": "Senior Level (5+ Yrs)",
+    "skills": [],
+    "summary": "",
+    "apply_url": "https://in.linkedin.com/jobs/view/senior-specialist-technical-writer-at-infineon-technologies-4474310054",
+    "naukri_url": null,
+    "source": "LinkedIn",
+    "date": "2026-12-13",
+    "verified_at": "2026-12-13T02:35:29Z"
   },
   {
     "id": "55e70618",
@@ -58,21 +58,7 @@
     "naukri_url": null,
     "source": "LinkedIn",
     "date": "2026-12-12",
-    "verified_at": "2026-12-12T03:59:28Z"
-  },
-  {
-    "id": "73430ae1",
-    "job_title": "UX Writer",
-    "company": "Angel One",
-    "location": "Bangalore",
-    "experience": "3 Yrs",
-    "skills": [],
-    "summary": "",
-    "apply_url": "https://in.linkedin.com/jobs/view/ux-writer-at-angel-one-4497947113",
-    "naukri_url": null,
-    "source": "LinkedIn",
-    "date": "2026-12-12",
-    "verified_at": "2026-12-12T03:59:28Z"
+    "verified_at": "2026-12-13T02:35:29Z"
   },
   {
     "id": "673692f3",
@@ -86,7 +72,7 @@
     "naukri_url": null,
     "source": "LinkedIn",
     "date": "2026-12-11",
-    "verified_at": "2026-12-12T03:59:28Z"
+    "verified_at": "2026-12-13T02:35:29Z"
   },
   {
     "id": "2ebdf3e6",
@@ -100,7 +86,7 @@
     "naukri_url": null,
     "source": "LinkedIn",
     "date": "2026-12-10",
-    "verified_at": "2026-12-12T03:59:28Z"
+    "verified_at": "2026-12-13T02:35:29Z"
   },
   {
     "id": "33e5c026",
@@ -114,7 +100,7 @@
     "naukri_url": null,
     "source": "LinkedIn",
     "date": "2026-12-10",
-    "verified_at": "2026-12-12T03:59:28Z"
+    "verified_at": "2026-12-13T02:35:29Z"
   },
   {
     "id": "672c16f5",
@@ -128,35 +114,7 @@
     "naukri_url": null,
     "source": "LinkedIn",
     "date": "2026-12-10",
-    "verified_at": "2026-12-12T03:59:28Z"
-  },
-  {
-    "id": "3f181492",
-    "job_title": "Hardware Documentation Management Engineer",
-    "company": "Capgemini Engineering",
-    "location": "Bangalore",
-    "experience": "1-3 Yrs",
-    "skills": [],
-    "summary": "",
-    "apply_url": "https://in.linkedin.com/jobs/view/hardware-documentation-management-engineer-at-capgemini-engineering-4495531116",
-    "naukri_url": null,
-    "source": "LinkedIn",
-    "date": "2026-12-08",
-    "verified_at": "2026-12-12T03:59:28Z"
-  },
-  {
-    "id": "a85173d5",
-    "job_title": "Technical Writer",
-    "company": "HONHR",
-    "location": "Bangalore",
-    "experience": "2-6 Yrs",
-    "skills": [],
-    "summary": "",
-    "apply_url": "https://in.linkedin.com/jobs/view/technical-writer-in-chennai-delhi-kolkata-mumbai-bangalore-at-honhr-4498933546?position=17&pageNum=0&refId=oWsYTekfBwYXpmVay6c9NA%3D%3D&trackingId=dDDQWu3FHBxvFyKblxHY%2BA%3D%3D",
-    "naukri_url": null,
-    "source": "LinkedIn",
-    "date": "2026-12-08",
-    "verified_at": "2026-12-12T03:59:28Z"
+    "verified_at": "2026-12-13T02:35:29Z"
   },
   {
     "id": "40d806b9",
@@ -170,7 +128,7 @@
     "naukri_url": null,
     "source": "LinkedIn",
     "date": "2026-12-08",
-    "verified_at": "2026-12-12T03:59:28Z"
+    "verified_at": "2026-12-13T02:35:29Z"
   },
   {
     "id": "28f50482",
@@ -184,7 +142,7 @@
     "naukri_url": null,
     "source": "LinkedIn",
     "date": "2026-12-08",
-    "verified_at": "2026-12-12T03:59:28Z"
+    "verified_at": "2026-12-13T02:35:29Z"
   },
   {
     "id": "e81ad4c4",
@@ -193,16 +151,35 @@
     "location": "Bangalore",
     "experience": "6-8 Yrs",
     "skills": [
-      "Technical Documentation",
+      "Technical Writing",
       "DITA",
       "ServiceNow",
-      "Product Management"
+      "Product Documentation"
     ],
     "summary": "",
     "apply_url": "https://www.naukri.com/job-listings-technical-writer-nexturn-bengaluru-6-to-8-years-031226026092",
     "naukri_url": "https://www.naukri.com/job-listings-technical-writer-nexturn-bengaluru-6-to-8-years-031226026092",
     "source": "Naukri",
-    "date": "2026-12-12",
-    "verified_at": "2026-12-12T03:59:28Z"
+    "date": "2026-12-13",
+    "verified_at": "2026-12-13T02:35:29Z"
+  },
+  {
+    "id": "fc22e22a",
+    "job_title": "Custom Software Engineer",
+    "company": "Accenture",
+    "location": "Bangalore",
+    "experience": "5-10 Yrs",
+    "skills": [
+      "Lambda Expressions",
+      "Angular",
+      "AWS Sagemaker",
+      "Microsoft Azure"
+    ],
+    "summary": "",
+    "apply_url": "https://www.naukri.com/information-technology-developer-jobs-in-bangalore-rural-6",
+    "naukri_url": "https://www.naukri.com/information-technology-developer-jobs-in-bangalore-rural-6",
+    "source": "Naukri",
+    "date": "2026-12-13",
+    "verified_at": "2026-12-13T02:35:29Z"
   }
 ]
