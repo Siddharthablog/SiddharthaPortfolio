@@ -807,21 +807,22 @@ function ResponsibilitiesViz({
 
 // ── Company-specific data ─────────────────────────────────────────────────────
 const IBM_RESP = [
-  "Author API, CLI, and developer guides for IBM Cloud Power Virtual Server",
-  "Collaborate with AI documentation architects to restructure content for LLM and chatbot consumption",
-  "Automated obsolete version docs with Python + Ollama — reduced 3-day process to under 4 hours",
-  "Deployed Streamlit + RAG peer-review system, reducing peer-review time by 40%",
-  "Apply DITAVAL profiling across 6 IBM Power Server models — reduced content duplication by 65%",
-  "Use local LLM inference (Ollama) to improve content accuracy, consistency, and end-user experience",
-  "Align IBM Cloud documentation with product roadmap across multiple Engineering and PM teams",
-  "Explore Langflow and n8n to scale DocOps workflows and documentation automation",
-  "Mentor junior writers through knowledge transfer sessions; perform peer reviews for IBM Cloud doc sets",
-  "Participate in hackathons, Hacktoberfest, and open-source AI documentation initiatives",
+  "Test the IBM AI assistant with AI documentation architects using real customer chat evaluation sets, trace hallucinations in Langfuse, and restructure content for accurate retrieval",
+  "Create IDE skills (skills.md files) that automate documentation and architecture diagram tasks — now used by 20 writers across 3 teams",
+  "Build a RAG-based local MCP server that brings real-time IBM Style Guide compliance into agentic IDE workflows",
+  "Won quarterly IBM awards for the AI-powered draw.io skill and the IBM Style Guide MCP server; presented both at internal forums",
+  "Automate obsolete version documentation with Python and local LLMs — reduced a 3-day manual process to under 4 hours",
+  "Author API, CLI, and developer documentation for IBM Cloud Power Virtual Server using Markdown and Git workflows",
+  "Maintain hardware component documentation and troubleshooting guides for IBM Power Systems servers",
+  "Apply DITAVAL-based conditional profiling across 6 IBM Power Server models",
+  "Write release notes and product updates with Engineering and Product Management across Agile release cycles",
+  "Review IBM Cloud documentation across multiple product sets and mentor junior technical writers",
 ];
 function IbmViz(_?: { active?: boolean }) { return <ResponsibilitiesViz items={IBM_RESP} color="hsl(210,88%,52%)" />; }
 
 const XYLEM_RESP = [
   "Owned end-to-end IoT documentation for cloud platforms, applications, and gateways",
+  "Authored docs for 60+ APIs from scratch, enabling faster third-party integrations",
   "Collaborated with developers in source code to produce Swagger/OpenAPI documentation",
   "Provided documentation demos to stakeholders after each two-week sprint",
   "Operated in an agile environment with sprint planning and review cycles",
@@ -850,12 +851,15 @@ function KreatioViz(_?: { active?: boolean }) { return <ResponsibilitiesViz item
 // SKILLS animated viz
 // ─────────────────────────────────────────────────────────────────────────────
 const SKILL_GROUPS = [
+  { label: "Authoring Guidelines", color: "hsl(340,70%,50%)", items: ["IBM Style Guide","Microsoft MSTP"] },
   { label: "Markup & Programming", color: "hsl(210,88%,52%)", items: ["DITA","XML","Markdown","YAML","JSON","HTML","JavaScript","reStructuredText","Python"] },
   { label: "Authoring Tools",      color: "hsl(100,40%,44%)", items: ["Arbortext Editor","Oxygen XML","Acrolinx","VS Code"] },
-  { label: "AI Frameworks",        color: "hsl(260,60%,55%)", items: ["LangChain","LangGraph","Streamlit","Docling","RAG","MCP","Ollama"] },
-  { label: "CCMS & Content",       color: "hsl(40,90%,52%)",  items: ["Astoria","Contenta","DITAVAL","Single Sourcing","Info Mapping"] },
-  { label: "CI/CD & Collaboration",color: "hsl(200,80%,44%)", items: ["Jenkins","GitHub","JIRA","Confluence","Swagger"] },
-  { label: "Graphics & Media",     color: "hsl(0,70%,55%)",   items: ["draw.io","Clipchamp","TechSmith Camtasia"] },
+  { label: "Agentic IDE",          color: "hsl(180,60%,38%)", items: ["Antigravity","Codex","BOB","Cursor"] },
+  { label: "AI Frameworks",        color: "hsl(260,60%,55%)", items: ["LangChain","LangGraph","Langfuse","Docling","RAG","MCP Server"] },
+  { label: "Local LLM Inference",  color: "hsl(280,55%,52%)", items: ["Ollama","vLLM","Unsloth"] },
+  { label: "CCMS (DITA)",          color: "hsl(40,90%,52%)",  items: ["Astoria","Contenta","DITAVAL"] },
+  { label: "CI/CD & Collaboration",color: "hsl(200,80%,44%)", items: ["Jenkins","GitHub","GitHub Actions","JIRA","Confluence"] },
+  { label: "Graphics & Video",     color: "hsl(0,70%,55%)",   items: ["draw.io","Clipchamp","TechSmith Camtasia"] },
 ];
 function SkillsViz({ active }: { active: boolean }) {
   const allCount = SKILL_GROUPS.reduce((s, g) => s + g.items.length, 0);
@@ -955,7 +959,7 @@ const HIGHLIGHTS = [
   {
     icon: "🤖",
     title: "AI Documentation",
-    items: ["RAG systems · Agentic AI","Prompt templates","LLM integration docs"],
+    items: ["RAG · Agentic AI · MCP","AI assistant evaluation","Hallucination tracing (Langfuse)"],
     color: "hsl(210,88%,52%)",
   },
   {
@@ -967,19 +971,19 @@ const HIGHLIGHTS = [
   {
     icon: "⚙️",
     title: "AI Automation",
-    items: ["Python · LangChain · LangGraph","Streamlit · Docling · MCP","Ollama · n8n · Langflow"],
+    items: ["Python · LangChain · LangGraph","IDE skills · MCP server","Ollama · vLLM · Unsloth"],
     color: "hsl(40,90%,52%)",
   },
   {
     icon: "🎓",
     title: "Certifications",
-    items: ["Agentic AI Bootcamp · 2025","Technical Writing (TWB)","Docker · Hybrid Cloud"],
+    items: ["AI Security Bootcamp · in progress","Agentic AI Bootcamp","n8n AI Automation Bootcamp"],
     color: "hsl(260,60%,55%)",
   },
   {
-    icon: "⚡",
-    title: "Community",
-    items: ["WatsonX Agentic AI Hackathon","Hacktoberfest contributor","Dev.to · Medium blogger"],
+    icon: "🏆",
+    title: "Recognition",
+    items: ["Quarterly IBM awards","draw.io skill · Style Guide MCP","Presented at internal forums"],
     color: "hsl(40,90%,48%)",
   },
   {
@@ -995,23 +999,23 @@ const KEY_ACHIEVEMENTS = [
   {
     stat: "3 days → 4 hrs",
     label: "Automated archival",
-    desc: "Python + Ollama solution for identifying and removing version-specific DITA content",
+    desc: "Python scripts and local LLMs for identifying and removing obsolete version documentation",
     color: "hsl(100,40%,44%)",
     icon: "⚡",
   },
   {
-    stat: "40% faster",
-    label: "Peer-review time",
-    desc: "Streamlit + Python + Ollama + Docling RAG system for style guide enforcement and review automation",
+    stat: "20 writers",
+    label: "Using my IDE skills",
+    desc: "Skills and an IBM Style Guide MCP server adopted across 3 teams; won quarterly IBM awards",
     color: "hsl(210,88%,52%)",
     icon: "🤖",
   },
   {
-    stat: "65% less",
-    label: "Content duplication",
-    desc: "Managed docs across 6 IBM Power Server models using DITAVAL profiling from a single source",
+    stat: "60+ APIs",
+    label: "Documented from scratch",
+    desc: "Authored API documentation at Xylem, enabling faster third-party integrations",
     color: "hsl(260,60%,55%)",
-    icon: "🗂",
+    icon: "📘",
   },
 ];
 
@@ -1144,7 +1148,7 @@ export default function App() {
   const isMobile = useIsMobile();
   const EXP: RowDef[] = [
     {
-      title: "IBM Labs R&D — Technical Content Professional",
+      title: "IBM Labs R&D — Technical Content Specialist",
       desc: (
         <>
           <strong style={{ color: "var(--text)", display: "block", marginBottom: 4 }}>Sep 2022 — Present · 11+ yrs overall</strong>
@@ -1158,8 +1162,9 @@ export default function App() {
             <strong style={{ color: "var(--text)" }}>Tools:</strong><br />
             <Tag label="DITA" color="hsl(210,88%,52%)" /><Tag label="Oxygen XML" color="hsl(210,88%,52%)" />
             <Tag label="Acrolinx" color="hsl(210,88%,52%)" /><Tag label="Python" color="hsl(100,40%,44%)" />
-            <Tag label="Ollama" color="hsl(100,40%,44%)" /><Tag label="Streamlit" color="hsl(100,40%,44%)" />
-            <Tag label="LangChain" color="hsl(260,60%,55%)" /><Tag label="Jenkins" color="hsl(40,90%,50%)" />
+            <Tag label="Ollama" color="hsl(100,40%,44%)" /><Tag label="Langfuse" color="hsl(260,60%,55%)" />
+            <Tag label="LangChain" color="hsl(260,60%,55%)" /><Tag label="MCP Server" color="hsl(260,60%,55%)" />
+            <Tag label="Jenkins" color="hsl(40,90%,50%)" />
             <Tag label="GitHub" color="hsl(40,90%,50%)" /><Tag label="JIRA" color="hsl(40,90%,50%)" />
           </div>
         </>
@@ -1233,7 +1238,7 @@ export default function App() {
   const SKILLS: RowDef[] = [
     {
       title: "Skills & Tools",
-      desc: "Ten years of experience designing and maintaining documentation tooling across markup languages, authoring environments, CI/CD pipelines, and AI automation.",
+      desc: "11+ years of experience designing and maintaining documentation tooling across markup languages, authoring environments, agentic IDEs, CI/CD pipelines, and AI automation.",
       Viz: SkillsViz,
     },
   ];
@@ -1249,7 +1254,7 @@ export default function App() {
           <span style={{
             fontSize: 10, fontWeight: 700, letterSpacing: "0.16em",
             textTransform: "uppercase", color: "var(--muted)",
-          }}>Technical Content Professional · IBM Labs</span>
+          }}>Senior Information Developer · IBM</span>
           <span style={{
             fontSize: 10, fontWeight: 800, padding: "2px 10px", borderRadius: 9999,
             background: "hsl(100,40%,44%,0.12)", border: "1.5px solid hsl(100,40%,44%,0.3)",
@@ -1263,7 +1268,7 @@ export default function App() {
           marginTop: 14, fontSize: "0.88rem", color: "var(--muted)",
           maxWidth: 560, margin: "14px auto 0", lineHeight: 1.8,
         }}>
-          Technical Writer and AI Documentation Specialist with expertise in RAG systems, Agentic AI, and DocOps automation. Seeking a leadership role to design AI-driven documentation strategies and mentor teams in modern documentation practices.
+          Technical writer with 11+ years documenting software, hardware, cloud, and AI products. I write content for both people and AI retrieval systems, test it against real customer questions, and automate the documentation pipeline with Python, skills, and MCP servers. Seeking a leadership role to build documentation infrastructure, automate content pipelines, and help writers move confidently into AI-driven workflows.
           <span style={{ display: "block", marginTop: 6, fontSize: "0.8rem" }}>
             Open to: Remote &amp; Full-time
           </span>
@@ -1349,8 +1354,9 @@ export default function App() {
             {[
               { icon: "🎓", type: "DEGREE", title: "BE Computer Science", sub: "Dayananda Sagar College, Bangalore · 2014", color: "hsl(210,88%,52%)" },
               { icon: "📜", type: "CERT", title: "Technical Writing", sub: "The Writers Block (TWB) · 2015", color: "hsl(100,40%,44%)" },
-              { icon: "🤖", type: "CERT", title: "Agentic AI Bootcamp", sub: "LangGraph & LangChain · 2025", color: "hsl(260,60%,55%)" },
-              { icon: "🔄", type: "CERT", title: "EXIN Agile Scrum Master", sub: "Agile & Scrum · 2022", color: "hsl(16,80%,52%)" },
+              { icon: "🤖", type: "CERT", title: "Agentic AI Bootcamp", sub: "LangGraph & LangChain", color: "hsl(260,60%,55%)" },
+              { icon: "⚙️", type: "CERT", title: "AI Automation Bootcamp", sub: "Agentic AI with n8n", color: "hsl(16,80%,52%)" },
+              { icon: "🔒", type: "IN PROGRESS", title: "AI Security Bootcamp", sub: "Guardrails, LLM Gateways & Observability · Udemy · Jan 2027", color: "hsl(0,70%,55%)" },
             ].map(e => (
               <div key={e.title} style={{
                 display: "flex", alignItems: "center", gap: 12,
@@ -1389,7 +1395,7 @@ export default function App() {
             {[
               { icon: "🐳", type: "CERT", title: "Docker Essentials", sub: "Containerization fundamentals", color: "hsl(200,80%,44%)" },
               { icon: "☁️", type: "CERT", title: "Hybrid Cloud Essentials", sub: "Data Center & Cloud Infrastructure", color: "hsl(40,90%,52%)" },
-              { icon: "📡", type: "CERT", title: "APIs with JSON", sub: "API and CLI Documentation · 2017", color: "hsl(16,80%,52%)" },
+              { icon: "🏅", type: "AWARD", title: "Quarterly IBM Awards", sub: "AI-powered draw.io skill · IBM Style Guide MCP server", color: "hsl(16,80%,52%)" },
               { icon: "🏆", type: "HACKATHON", title: "IBMer watsonx Challenge", sub: "Runner-up · 2025", color: "hsl(260,60%,55%)" },
             ].map(e => (
               <div key={e.title} style={{

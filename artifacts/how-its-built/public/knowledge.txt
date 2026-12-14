@@ -8,24 +8,24 @@ Availability: Open to Remote & Full-time
 Total Experience: 11+ years in Technical Writing, AI Documentation, and DocOps Automation
 
 ## PROFESSIONAL SUMMARY
-Siddhartha Mani is a seasoned Technical Writer and AI Documentation Specialist with 11+ years of experience creating developer-grade documentation for enterprise products at IBM, Xylem, Unisys, and Kreatio. He specialises in structuring content for LLM and RAG consumption, automating documentation workflows with Python and local LLMs, and single-sourcing large content sets using DITA and DITAVAL profiling. He is actively seeking a leadership role to design AI-driven documentation strategies and mentor teams in modern DocOps automation practices.
+Siddhartha Mani is a Senior Information Developer at IBM and a technical writer with 11+ years of experience documenting software, hardware, cloud and AI products at IBM, Xylem, Unisys, and Kreatio. He writes content for both people and AI retrieval systems, tests it against real customer questions, and automates the documentation pipeline with Python, skills and MCP servers. He is looking for a leadership role to build documentation infrastructure, automate content pipelines, and help writers move confidently into AI-driven workflows.
 
 ## CURRENT ROLE — IBM Labs R&D
-Job Title: Technical Content Professional
+Job Title: Technical Content Specialist (Senior Information Developer)
 Company: IBM Labs R&D
 Duration: September 2022 to Present
 Domain: Hybrid Cloud, Data Center Server
 Key Responsibilities:
-- Author API references, CLI guides, and developer guides for IBM Cloud Power Virtual Server
-- Collaborate with AI documentation architects to restructure content for LLM and chatbot consumption
-- Automated obsolete version docs using Python + Ollama, reducing a 3-day manual process to under 4 hours
-- Deployed Streamlit + RAG peer-review system, cutting peer-review time by 40%
-- Apply DITAVAL profiling across 6 IBM Power Server models (Power10 and Power11), reducing content duplication by 65%
-- Use local LLM inference via Ollama to improve content accuracy, consistency, and end-user experience
-- Align IBM Cloud documentation with product roadmap across Engineering and Product Management teams
-- Explore Langflow and n8n to scale DocOps workflows and documentation automation pipelines
-- Mentor junior writers through knowledge-transfer sessions and perform peer reviews across IBM Cloud doc sets
-- Participate in hackathons, Hacktoberfest, and open-source AI documentation initiatives
+- Test the IBM AI assistant with AI documentation architects using evaluation sets of real customer chats, trace hallucinations in Langfuse, and restructure content for accurate retrieval
+- Create multiple IDE skills (skills.md files) that automate documentation tasks and architecture diagram creation; 20 writers across 3 teams now use them
+- Build a RAG-based local MCP server that integrates real-time IBM Style Guide compliance into agentic IDE workflows
+- Received quarterly IBM awards for the AI-powered draw.io skill and the IBM Style Guide MCP server; presented both at multiple internal forums and worked with other IBM business units to adopt them
+- Automate obsolete version documentation using Python scripts and local LLMs with token-efficient processing, reducing a 3-day manual process to under 4 hours
+- Author API, CLI, and developer documentation for IBM Cloud Power Virtual Server using Markdown and Git-based workflows
+- Maintain hardware component documentation and troubleshooting guides for IBM Power Systems servers
+- Design and apply DITAVAL-based conditional profiling to manage structured XML content across 6 IBM Power Server models
+- Write release notes and product updates in collaboration with Engineering and Product Management across Agile release cycles
+- Review IBM Cloud documentation across multiple product sets and mentor junior technical writers
 
 ## PREVIOUS ROLE — Xylem India R&D
 Job Title: Lead Technical Writer
@@ -34,6 +34,7 @@ Duration: June 2020 to September 2022
 Domain: IoT Cloud, IoT Application
 Key Responsibilities:
 - Owned end-to-end IoT documentation for cloud platforms, IoT applications, and gateways
+- Authored docs for 60+ APIs from scratch, enabling faster third-party integrations
 - Collaborated with developers in source code to produce Swagger and OpenAPI documentation
 - Provided documentation demos to stakeholders after each two-week sprint
 - Operated in an agile environment with sprint planning and review cycles
@@ -61,14 +62,17 @@ Key Responsibilities:
 - Produced Kreatio Enterprise Resource Planning ERP video tutorials for clients
 
 ## TECHNICAL SKILLS
-Ten years of experience designing and maintaining documentation tooling across markup languages, authoring environments, CI/CD pipelines, and AI automation.
+11+ years of experience designing and maintaining documentation tooling across markup languages, authoring environments, agentic IDEs, CI/CD pipelines, and AI automation.
 
+Authoring Guidelines: IBM Style Writing Guide, Microsoft MSTP
 Markup and Programming Languages: DITA, XML, Markdown, YAML, JSON, HTML, JavaScript, TypeScript, reStructuredText, Python
 Authoring Tools: Arbortext Editor, Oxygen XML, Acrolinx, VS Code
-AI and Automation Frameworks: LangChain, LangGraph, Streamlit, Docling, RAG, MCP, Ollama, n8n, Langflow
-CCMS and Content Management: Astoria, Contenta, DITAVAL, Single Sourcing, Information Mapping
-CI and CD and Collaboration Tools: Jenkins, GitHub, JIRA, Confluence, Swagger, GitHub Actions
-Graphics and Media Tools: draw.io, Clipchamp, TechSmith Camtasia
+Agentic IDE: Antigravity, Codex, BOB, Cursor
+AI Frameworks: LangChain, LangGraph, Langfuse, Docling, RAG, MCP Server
+Local LLM Inference: Ollama, vLLM, Unsloth
+CCMS (DITA): Astoria, Contenta, DITAVAL
+CI and CD and Collaboration Tools: Jenkins, GitHub, GitHub Actions, JIRA, Confluence
+Graphics and Video Tools: draw.io, Clipchamp, TechSmith Camtasia
 Modern Web Stack: React 19, Vite, Tailwind CSS, TypeScript, Framer Motion, Radix UI
 
 ## PORTFOLIO PROJECTS
@@ -153,9 +157,9 @@ Development:
 GitHub: https://github.com/Siddharthablog
 
 ## KEY ACHIEVEMENTS
-Achievement 1: Reduced 3-day doc archival process to under 4 hours using Python and Ollama to automate identification and removal of version-specific DITA content
-Achievement 2: Cut peer-review time by 40% by deploying a Streamlit, Python, Ollama, and Docling RAG system for automated style-guide enforcement
-Achievement 3: Reduced content duplication by 65% by managing documentation across 6 IBM Power Server models using DITAVAL profiling from a single DITA source
+Achievement 1: Reduced 3-day doc archival process to under 4 hours using Python scripts and local LLMs to automate identification and removal of obsolete version documentation
+Achievement 2: Created IDE skills and a RAG-based IBM Style Guide MCP server; 20 writers across 3 teams use the skills, and both won quarterly IBM awards
+Achievement 3: Authored documentation for 60+ APIs from scratch at Xylem, enabling faster third-party integrations
 Achievement 4: Documented 7+ IBM Cloud products including IBM Cloud Power Virtual Server and IBM Power10 and Power11 server families
 Achievement 5: Participated in WatsonX Agentic AI Hackathon and Hacktoberfest as an active open-source contributor
 Achievement 6: Built a complete portfolio website from scratch using modern web technologies, demonstrating full-stack capabilities in React, TypeScript, and deployment automation
@@ -164,7 +168,9 @@ Achievement 7: Created an automated Tech Pulse curation engine that aggregates A
 ## EDUCATION AND CERTIFICATIONS
 BE Computer Science, Dayananda Sagar College, Bangalore, 2014
 Technical Writing Certification, The Writers Block TWB, 2015
-Agentic AI Bootcamp — LangGraph and LangChain, 2025
+AI Security Bootcamp: Guardrails, LLM Gateways, and Observability, Udemy (in progress, expected January 2027)
+Complete Agentic AI Bootcamp with LangGraph and LangChain
+Complete AI Automation and Agentic AI Bootcamp with n8n
 Docker Essentials — Containerisation fundamentals
 Hybrid Cloud Essentials — Data Center and Cloud Infrastructure
 
