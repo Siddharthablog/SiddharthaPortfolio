@@ -807,16 +807,15 @@ function ResponsibilitiesViz({
 
 // ── Company-specific data ─────────────────────────────────────────────────────
 const IBM_RESP = [
-  "Test the IBM AI assistant with AI documentation architects using real customer chat evaluation sets, trace hallucinations in Langfuse, and restructure content for accurate retrieval",
-  "Create IDE skills (skills.md files) that automate documentation and architecture diagram tasks — now used by 20 writers across 3 teams",
-  "Build a RAG-based local MCP server that brings real-time IBM Style Guide compliance into agentic IDE workflows",
-  "Won quarterly IBM awards for the AI-powered draw.io skill and the IBM Style Guide MCP server; presented both at internal forums",
-  "Automate obsolete version documentation with Python and local LLMs — reduced a 3-day manual process to under 4 hours",
-  "Author API, CLI, and developer documentation for IBM Cloud Power Virtual Server using Markdown and Git workflows",
-  "Maintain hardware component documentation and troubleshooting guides for IBM Power Systems servers",
-  "Apply DITAVAL-based conditional profiling across 6 IBM Power Server models",
-  "Write release notes and product updates with Engineering and Product Management across Agile release cycles",
-  "Review IBM Cloud documentation across multiple product sets and mentor junior technical writers",
+  "Test the IBM AI assistant with AI documentation architects using evaluation sets of real customer chats, trace hallucinations in Langfuse, and restructure content for accurate retrieval.",
+  "Create multiple IDE skills (skills.md files) that automate documentation tasks and architecture diagram creation. 20 writers across 3 teams now use them.",
+  "Build a RAG-based local MCP server to integrate real-time IBM Style Guide compliance into agentic IDE workflows.",
+  "Automate obsolete version documentation using Python scripts and local LLMs with token-efficient processing, reducing a 3-day manual process to under 4 hours.",
+  "Review IBM Cloud documentation across multiple product sets and mentor junior technical writers.",
+  "Author API, CLI, and developer documentation for IBM Cloud Power Virtual Server using Markdown and Git-based workflows.",
+  "Maintain hardware component documentation and troubleshooting guides for IBM Power Systems servers.",
+  "Design and apply DITAVAL-based conditional profiling to manage structured XML content across 6 IBM Power Server models.",
+  "Write release notes and product updates in collaboration with Engineering and Product Management teams across Agile release cycles.",
 ];
 function IbmViz(_?: { active?: boolean }) { return <ResponsibilitiesViz items={IBM_RESP} color="hsl(210,88%,52%)" />; }
 

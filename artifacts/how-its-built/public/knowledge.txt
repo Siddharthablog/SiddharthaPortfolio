@@ -16,16 +16,15 @@ Company: IBM Labs R&D
 Duration: September 2022 to Present
 Domain: Hybrid Cloud, Data Center Server
 Key Responsibilities:
-- Test the IBM AI assistant with AI documentation architects using evaluation sets of real customer chats, trace hallucinations in Langfuse, and restructure content for accurate retrieval
-- Create multiple IDE skills (skills.md files) that automate documentation tasks and architecture diagram creation; 20 writers across 3 teams now use them
-- Build a RAG-based local MCP server that integrates real-time IBM Style Guide compliance into agentic IDE workflows
-- Received quarterly IBM awards for the AI-powered draw.io skill and the IBM Style Guide MCP server; presented both at multiple internal forums and worked with other IBM business units to adopt them
-- Automate obsolete version documentation using Python scripts and local LLMs with token-efficient processing, reducing a 3-day manual process to under 4 hours
-- Author API, CLI, and developer documentation for IBM Cloud Power Virtual Server using Markdown and Git-based workflows
-- Maintain hardware component documentation and troubleshooting guides for IBM Power Systems servers
-- Design and apply DITAVAL-based conditional profiling to manage structured XML content across 6 IBM Power Server models
-- Write release notes and product updates in collaboration with Engineering and Product Management across Agile release cycles
-- Review IBM Cloud documentation across multiple product sets and mentor junior technical writers
+- Test the IBM AI assistant with AI documentation architects using evaluation sets of real customer chats, trace hallucinations in Langfuse, and restructure content for accurate retrieval.
+- Create multiple IDE skills (skills.md files) that automate documentation tasks and architecture diagram creation. 20 writers across 3 teams now use them.
+- Build a RAG-based local MCP server to integrate real-time IBM Style Guide compliance into agentic IDE workflows.
+- Automate obsolete version documentation using Python scripts and local LLMs with token-efficient processing, reducing a 3-day manual process to under 4 hours.
+- Review IBM Cloud documentation across multiple product sets and mentor junior technical writers.
+- Author API, CLI, and developer documentation for IBM Cloud Power Virtual Server using Markdown and Git-based workflows.
+- Maintain hardware component documentation and troubleshooting guides for IBM Power Systems servers.
+- Design and apply DITAVAL-based conditional profiling to manage structured XML content across 6 IBM Power Server models.
+- Write release notes and product updates in collaboration with Engineering and Product Management teams across Agile release cycles.
 
 ## PREVIOUS ROLE — Xylem India R&D
 Job Title: Lead Technical Writer
