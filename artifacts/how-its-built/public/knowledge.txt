@@ -17,7 +17,7 @@ Duration: September 2022 to Present
 Domain: Hybrid Cloud, Data Center Server
 Key Responsibilities:
 - Test the IBM AI assistant with AI documentation architects using evaluation sets of real customer chats, trace hallucinations in Langfuse, and restructure content for accurate retrieval.
-- Create multiple IDE skills (skills.md files) that automate documentation tasks and architecture diagram creation. 20 writers across 3 teams now use them.
+- Create multiple IDE skills (skills.md files) that automate documentation tasks and architecture diagram creation. 20+ writers across 3 teams now use them.
 - Build a RAG-based local MCP server to integrate real-time IBM Style Guide compliance into agentic IDE workflows.
 - Automate obsolete version documentation using Python scripts and local LLMs with token-efficient processing, reducing a 3-day manual process to under 4 hours.
 - Review IBM Cloud documentation across multiple product sets and mentor junior technical writers.
@@ -157,7 +157,7 @@ GitHub: https://github.com/Siddharthablog
 
 ## KEY ACHIEVEMENTS
 Achievement 1: Reduced 3-day doc archival process to under 4 hours using Python scripts and local LLMs to automate identification and removal of obsolete version documentation
-Achievement 2: Created IDE skills and a RAG-based IBM Style Guide MCP server; 20 writers across 3 teams use the skills, and both won quarterly IBM awards
+Achievement 2: Created IDE skills and a RAG-based IBM Style Guide MCP server; 20+ writers across 3 teams use the skills, and both won quarterly IBM awards
 Achievement 3: Authored documentation for 60+ APIs from scratch at Xylem, enabling faster third-party integrations
 Achievement 4: Documented 7+ IBM Cloud products including IBM Cloud Power Virtual Server and IBM Power10 and Power11 server families
 Achievement 5: Participated in WatsonX Agentic AI Hackathon and Hacktoberfest as an active open-source contributor

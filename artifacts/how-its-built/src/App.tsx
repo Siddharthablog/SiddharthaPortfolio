@@ -808,7 +808,7 @@ function ResponsibilitiesViz({
 // ── Company-specific data ─────────────────────────────────────────────────────
 const IBM_RESP = [
   "Test the IBM AI assistant with AI documentation architects using evaluation sets of real customer chats, trace hallucinations in Langfuse, and restructure content for accurate retrieval.",
-  "Create multiple IDE skills (skills.md files) that automate documentation tasks and architecture diagram creation. 20 writers across 3 teams now use them.",
+  "Create multiple IDE skills (skills.md files) that automate documentation tasks and architecture diagram creation. 20+ writers across 3 teams now use them.",
   "Build a RAG-based local MCP server to integrate real-time IBM Style Guide compliance into agentic IDE workflows.",
   "Automate obsolete version documentation using Python scripts and local LLMs with token-efficient processing, reducing a 3-day manual process to under 4 hours.",
   "Review IBM Cloud documentation across multiple product sets and mentor junior technical writers.",
@@ -1003,7 +1003,7 @@ const KEY_ACHIEVEMENTS = [
     icon: "⚡",
   },
   {
-    stat: "20 writers",
+    stat: "20+ writers",
     label: "Using my IDE skills",
     desc: "Skills and an IBM Style Guide MCP server adopted across 3 teams; won quarterly IBM awards",
     color: "hsl(210,88%,52%)",
