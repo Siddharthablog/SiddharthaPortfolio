@@ -16,7 +16,91 @@
     "naukri_url": "https://www.naukri.com/job-listings-documentation-engineer-document-controller-infosys-noida-bengaluru-2-to-6-years-030625019372",
     "source": "LinkedIn + Naukri",
     "date": "2026-12-10",
-    "verified_at": "2026-12-14T02:22:52Z"
+    "verified_at": "2026-12-15T08:21:30Z"
+  },
+  {
+    "id": "df14e40c",
+    "job_title": "Documentation Specialist Validation Services",
+    "company": "Sartorius",
+    "location": "Bangalore",
+    "experience": "3 Yrs",
+    "skills": [],
+    "summary": "",
+    "apply_url": "https://in.linkedin.com/jobs/view/documentation-specialist-validation-services-at-sartorius-4501304964",
+    "naukri_url": null,
+    "source": "LinkedIn",
+    "date": "2026-12-15",
+    "verified_at": "2026-12-15T08:21:30Z"
+  },
+  {
+    "id": "33507b0c",
+    "job_title": "Technical Documentation Specialist",
+    "company": "OptikPrecision",
+    "location": "Bangalore Urban district",
+    "experience": "2-6 Yrs",
+    "skills": [],
+    "summary": "",
+    "apply_url": "https://in.linkedin.com/jobs/view/technical-documentation-specialist-at-optikprecision-4462911867",
+    "naukri_url": null,
+    "source": "LinkedIn",
+    "date": "2026-12-15",
+    "verified_at": "2026-12-15T08:21:30Z"
+  },
+  {
+    "id": "673692f3",
+    "job_title": "Senior Technical Writer II",
+    "company": "Couchbase",
+    "location": "Bangalore",
+    "experience": "3+ Yrs",
+    "skills": [],
+    "summary": "Senior Technical Writer II role at Couchbase in Bangalore.",
+    "apply_url": "https://in.linkedin.com/jobs/view/senior-technical-writer-ii-at-couchbase-4499385152",
+    "naukri_url": null,
+    "source": "LinkedIn",
+    "date": "2026-12-15",
+    "verified_at": "2026-12-15T08:21:30Z"
+  },
+  {
+    "id": "c565c22a",
+    "job_title": "Technical Writer",
+    "company": "Nokia",
+    "location": "Bangalore",
+    "experience": "5-6 Yrs",
+    "skills": [],
+    "summary": "Technical Writer role at Nokia in Bangalore.",
+    "apply_url": "https://in.linkedin.com/jobs/view/technical-writer-at-nokia-4461893412",
+    "naukri_url": null,
+    "source": "LinkedIn",
+    "date": "2026-12-15",
+    "verified_at": "2026-12-15T08:21:30Z"
+  },
+  {
+    "id": "73430ae1",
+    "job_title": "UX Writer",
+    "company": "Angel One",
+    "location": "Bangalore",
+    "experience": "3 Yrs",
+    "skills": [],
+    "summary": "UX Writer role at Angel One in Bangalore.",
+    "apply_url": "https://in.linkedin.com/jobs/view/ux-writer-at-angel-one-4497947113",
+    "naukri_url": null,
+    "source": "LinkedIn",
+    "date": "2026-12-15",
+    "verified_at": "2026-12-15T08:21:30Z"
+  },
+  {
+    "id": "179381c4",
+    "job_title": "Technical Writer (Content Engineer)",
+    "company": "Cohesity",
+    "location": "Bangalore Rural, Karnataka",
+    "experience": "2-6 Yrs",
+    "skills": [],
+    "summary": "Technical Writer (Content Engineer) role at Cohesity in Bangalore.",
+    "apply_url": "https://in.linkedin.com/jobs/view/technical-writer-content-engineer-at-cohesity-4500239984",
+    "naukri_url": null,
+    "source": "LinkedIn",
+    "date": "2026-12-15",
+    "verified_at": "2026-12-15T08:21:30Z"
   },
   {
     "id": "28e63d2d",
@@ -30,21 +114,7 @@
     "naukri_url": null,
     "source": "LinkedIn",
     "date": "2026-12-14",
-    "verified_at": "2026-12-14T02:22:52Z"
-  },
-  {
-    "id": "64e9d6ee",
-    "job_title": "Documentation Specialist Validation Services",
-    "company": "Sartorius",
-    "location": "Bangalore",
-    "experience": "3 Yrs",
-    "skills": [],
-    "summary": "",
-    "apply_url": "https://in.linkedin.com/jobs/view/documentation-specialist-validation-services-at-sartorius-4501304964?refId=1O6Nw6v8R5oxxSYaLRgFbg%3D%3D&trackingId=D2UmtnWNqQAqDoTY5OLByw%3D%3D",
-    "naukri_url": null,
-    "source": "LinkedIn",
-    "date": "2026-12-14",
-    "verified_at": "2026-12-14T02:22:52Z"
+    "verified_at": "2026-12-15T08:21:30Z"
   },
   {
     "id": "28715a7c",
@@ -58,35 +128,7 @@
     "naukri_url": null,
     "source": "LinkedIn",
     "date": "2026-12-14",
-    "verified_at": "2026-12-14T02:22:52Z"
-  },
-  {
-    "id": "73430ae1",
-    "job_title": "UX Writer",
-    "company": "Angel One",
-    "location": "Bangalore",
-    "experience": "3 Yrs",
-    "skills": [],
-    "summary": "",
-    "apply_url": "https://in.linkedin.com/jobs/view/ux-writer-at-angel-one-4497947113",
-    "naukri_url": null,
-    "source": "LinkedIn",
-    "date": "2026-12-14",
-    "verified_at": "2026-12-14T02:22:52Z"
-  },
-  {
-    "id": "09029809",
-    "job_title": "Technical Writer",
-    "company": "Job Alerts_Services",
-    "location": "Bangalore",
-    "experience": "2-6 Yrs",
-    "skills": [],
-    "summary": "",
-    "apply_url": "https://in.linkedin.com/jobs/view/technical-writer-at-job-alerts-services-4446964912",
-    "naukri_url": null,
-    "source": "LinkedIn",
-    "date": "2026-12-14",
-    "verified_at": "2026-12-14T02:22:52Z"
+    "verified_at": "2026-12-15T08:21:30Z"
   },
   {
     "id": "2d422f33",
@@ -100,7 +142,7 @@
     "naukri_url": null,
     "source": "LinkedIn",
     "date": "2026-12-14",
-    "verified_at": "2026-12-14T02:22:52Z"
+    "verified_at": "2026-12-15T08:21:30Z"
   },
   {
     "id": "c363e549",
@@ -114,7 +156,7 @@
     "naukri_url": null,
     "source": "LinkedIn",
     "date": "2026-12-14",
-    "verified_at": "2026-12-14T02:22:52Z"
+    "verified_at": "2026-12-15T08:21:30Z"
   },
   {
     "id": "55e70618",
@@ -128,21 +170,7 @@
     "naukri_url": null,
     "source": "LinkedIn",
     "date": "2026-12-12",
-    "verified_at": "2026-12-14T02:22:52Z"
-  },
-  {
-    "id": "673692f3",
-    "job_title": "Senior Technical Writer II",
-    "company": "Couchbase",
-    "location": "Bangalore",
-    "experience": "Senior Level (5+ Yrs)",
-    "skills": [],
-    "summary": "",
-    "apply_url": "https://in.linkedin.com/jobs/view/senior-technical-writer-ii-at-couchbase-4499385152",
-    "naukri_url": null,
-    "source": "LinkedIn",
-    "date": "2026-12-11",
-    "verified_at": "2026-12-14T02:22:52Z"
+    "verified_at": "2026-12-15T08:21:30Z"
   },
   {
     "id": "2ebdf3e6",
@@ -156,21 +184,7 @@
     "naukri_url": null,
     "source": "LinkedIn",
     "date": "2026-12-10",
-    "verified_at": "2026-12-14T02:22:52Z"
-  },
-  {
-    "id": "33e5c026",
-    "job_title": "Analyst—Information Developer / Technical Writer",
-    "company": "Nasdaq",
-    "location": "Bangalore",
-    "experience": null,
-    "skills": [],
-    "summary": "",
-    "apply_url": "https://in.linkedin.com/jobs/view/analyst%E2%80%94information-developer-technical-writer-at-nasdaq-4427500554",
-    "naukri_url": null,
-    "source": "LinkedIn",
-    "date": "2026-12-10",
-    "verified_at": "2026-12-14T02:22:52Z"
+    "verified_at": "2026-12-15T08:21:30Z"
   },
   {
     "id": "672c16f5",
@@ -184,7 +198,7 @@
     "naukri_url": null,
     "source": "LinkedIn",
     "date": "2026-12-10",
-    "verified_at": "2026-12-14T02:22:52Z"
+    "verified_at": "2026-12-15T08:21:30Z"
   },
   {
     "id": "40d806b9",
@@ -198,6 +212,6 @@
     "naukri_url": null,
     "source": "LinkedIn",
     "date": "2026-12-08",
-    "verified_at": "2026-12-14T02:22:52Z"
+    "verified_at": "2026-12-15T08:21:30Z"
   }
 ]
