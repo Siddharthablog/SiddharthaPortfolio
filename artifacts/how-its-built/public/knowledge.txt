@@ -155,6 +155,15 @@ Development:
 
 GitHub: https://github.com/Siddharthablog
 
+## WRITING SAMPLES
+Siddhartha's published writing samples, documentation samples, and sample links. Each one is a live page on his documentation site. He has not written any other public samples, so only share these links.
+- AI DocOps Pipeline: how he built an API DocOps pipeline with 4 AI agents and gate-based human approval that turn API specifications into structured developer documentation. Link: https://siddhartha.mintlify.site/ai/docops
+- RAG System Documentation (MCP and RAG): architecture and implementation guide for Retrieval-Augmented Generation workflows. Link: https://siddhartha.mintlify.site/ai/mcp-rag
+- Fine-Tuning Documentation: technical reference for fine-tuning large language models on domain-specific datasets. Link: https://siddhartha.mintlify.site/ai/fine-tuning
+- API Reference Documentation: endpoint documentation with request and response examples and authentication details. Link: https://student-e0a8b063.mintlify.site/api-reference/introduction
+- API DocOps web application (live tool behind the DocOps article): https://manisiddharthaportfolio.vercel.app/docops
+
+
 ## KEY ACHIEVEMENTS
 Achievement 1: Reduced 3-day doc archival process to under 4 hours using Python scripts and local LLMs to automate identification and removal of obsolete version documentation
 Achievement 2: Created IDE skills and a RAG-based IBM Style Guide MCP server; 20+ writers across 3 teams use the skills, and both won quarterly IBM awards

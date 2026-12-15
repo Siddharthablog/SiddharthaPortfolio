@@ -45,6 +45,26 @@ async function fetchAnswer(messages: Message[]): Promise<string> {
   return data.answer ?? "No response.";
 }
 
+// ── Responsive helper (updates on resize / rotation) ──────────────────────────
+function useIsMobile(breakpoint = 640) {
+  const [mobile, setMobile] = useState(
+    typeof window !== "undefined" && window.innerWidth < breakpoint,
+  );
+  useEffect(() => {
+    const onResize = () => setMobile(window.innerWidth < breakpoint);
+    window.addEventListener("resize", onResize);
+    return () => window.removeEventListener("resize", onResize);
+  }, [breakpoint]);
+  return mobile;
+}
+
+// Open links from answers in a new tab
+const markdownComponents = {
+  a: ({ node, ...props }: any) => (
+    <a {...props} target="_blank" rel="noopener noreferrer" />
+  ),
+};
+
 // ── ChatWidget ─────────────────────────────────────────────────────────────────
 export default function ChatWidget() {
   const [open, setOpen] = useState(false);
@@ -67,8 +87,7 @@ export default function ChatWidget() {
     }
   }, [open]);
 
-  const isMobile = () =>
-    typeof window !== "undefined" && window.innerWidth < 640;
+  const mobile = useIsMobile();
 
   async function send(text?: string) {
     const msg = (text ?? input).trim();
@@ -105,8 +124,8 @@ export default function ChatWidget() {
   }
 
   // ── Panel dimensions ──────────────────────────────────────────────────────
-  const panelW = isMobile() ? "calc(100vw - 32px)" : "340px";
-  const panelH = isMobile() ? "72vh" : "500px";
+  const panelW = mobile ? "calc(100vw - 24px)" : "min(400px, calc(100vw - 48px))";
+  const panelH = mobile ? "min(78dvh, calc(100dvh - 110px))" : "min(560px, calc(100dvh - 120px))";
 
   return (
     <>
@@ -120,7 +139,7 @@ export default function ChatWidget() {
           position: "fixed",
           bottom: 24,
           right: 24,
-          zIndex: 10010,
+          zIndex: 100002,
           height: 46,
           padding: open ? "0 20px" : "0 22px 0 16px",
           borderRadius: 9999,
@@ -166,8 +185,8 @@ export default function ChatWidget() {
         style={{
           position: "fixed",
           bottom: 88,
-          right: isMobile() ? 16 : 24,
-          zIndex: 10009,
+          right: mobile ? 12 : 24,
+          zIndex: 100001,
           width: panelW,
           height: panelH,
           background: "white",
@@ -285,7 +304,7 @@ export default function ChatWidget() {
             >
               <div
                 style={{
-                  maxWidth: "82%",
+                  maxWidth: "90%",
                   padding: "9px 13px",
                   borderRadius:
                     m.role === "user"
@@ -306,15 +325,11 @@ export default function ChatWidget() {
                 }}
               >
                 {m.role === "assistant" ? (
-                  <ReactMarkdown
-                    components={{
-                      p: ({ node, ...props }) => <p style={{ margin: "0 0 0.5em 0" }} {...props} />,
-                      ul: ({ node, ...props }) => <ul style={{ margin: "0.5em 0", paddingLeft: "1.5em" }} {...props} />,
-                      li: ({ node, ...props }) => <li style={{ marginBottom: "0.25em" }} {...props} />
-                    }}
-                  >
-                    {m.text}
-                  </ReactMarkdown>
+                  <div className="chat-md">
+                    <ReactMarkdown components={markdownComponents}>
+                      {m.text}
+                    </ReactMarkdown>
+                  </div>
                 ) : (
                   m.text
                 )}
@@ -427,8 +442,9 @@ export default function ChatWidget() {
               flex: 1,
               border: "1.5px solid hsl(40,14%,82%)",
               borderRadius: 9999,
+              minWidth: 0,
               padding: "8px 14px",
-              fontSize: 13,
+              fontSize: mobile ? 16 : 13,
               outline: "none",
               background: "white",
               color: "hsl(40,10%,18%)",
