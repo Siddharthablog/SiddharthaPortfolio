@@ -16,35 +16,91 @@
     "naukri_url": "https://www.naukri.com/job-listings-documentation-engineer-document-controller-infosys-noida-bengaluru-2-to-6-years-030625019372",
     "source": "LinkedIn + Naukri",
     "date": "2026-12-10",
-    "verified_at": "2026-12-15T08:21:30Z"
+    "verified_at": "2026-12-16T05:02:53Z"
   },
   {
-    "id": "df14e40c",
-    "job_title": "Documentation Specialist Validation Services",
-    "company": "Sartorius",
+    "id": "e9d48101",
+    "job_title": "Sr. Technical Writer",
+    "company": "Alteryx",
+    "location": "Bangalore",
+    "experience": "Senior Level (5+ Yrs)",
+    "skills": [],
+    "summary": "Sr. Technical Writer role at Alteryx in Bangalore.",
+    "apply_url": "https://in.linkedin.com/jobs/view/sr-technical-writer-at-alteryx-4469416712",
+    "naukri_url": null,
+    "source": "LinkedIn",
+    "date": "2026-12-16",
+    "verified_at": "2026-12-16T05:02:53Z"
+  },
+  {
+    "id": "718a4c0d",
+    "job_title": "Technical Writer",
+    "company": "GE Vernova",
+    "location": "Bangalore",
+    "experience": "5 Yrs",
+    "skills": [],
+    "summary": "Technical Writer role at GE Vernova in Bangalore.",
+    "apply_url": "https://in.linkedin.com/jobs/view/technical-writer-at-ge-vernova-4489818012?refId=xjNI%2Fio34j9ngM%2FmdzeTOg%3D%3D&trackingId=O6TBLQw3ywfLK9BBPa%2Bz4w%3D%3D",
+    "naukri_url": null,
+    "source": "LinkedIn",
+    "date": "2026-12-16",
+    "verified_at": "2026-12-16T05:02:53Z"
+  },
+  {
+    "id": "c565c22a",
+    "job_title": "Technical Writer",
+    "company": "Nokia",
+    "location": "Bangalore",
+    "experience": "5-6 Yrs",
+    "skills": [],
+    "summary": "Technical Writer role at Nokia in Bangalore.",
+    "apply_url": "https://in.linkedin.com/jobs/view/technical-writer-at-nokia-4461893412",
+    "naukri_url": null,
+    "source": "LinkedIn",
+    "date": "2026-12-16",
+    "verified_at": "2026-12-16T05:02:53Z"
+  },
+  {
+    "id": "73430ae1",
+    "job_title": "UX Writer",
+    "company": "Angel One",
     "location": "Bangalore",
     "experience": "3 Yrs",
     "skills": [],
-    "summary": "",
-    "apply_url": "https://in.linkedin.com/jobs/view/documentation-specialist-validation-services-at-sartorius-4501304964",
+    "summary": "UX Writer role at Angel One in Bangalore.",
+    "apply_url": "https://in.linkedin.com/jobs/view/ux-writer-at-angel-one-4497947113",
     "naukri_url": null,
     "source": "LinkedIn",
-    "date": "2026-12-15",
-    "verified_at": "2026-12-15T08:21:30Z"
+    "date": "2026-12-16",
+    "verified_at": "2026-12-16T05:02:53Z"
   },
   {
-    "id": "33507b0c",
-    "job_title": "Technical Documentation Specialist",
-    "company": "OptikPrecision",
-    "location": "Bangalore Urban district",
-    "experience": "2-6 Yrs",
+    "id": "2d422f33",
+    "job_title": "Senior Specialist Technical Writer",
+    "company": "Infineon Technologies",
+    "location": "Bengaluru East, Karnataka",
+    "experience": "Senior Level (5+ Yrs)",
     "skills": [],
-    "summary": "",
-    "apply_url": "https://in.linkedin.com/jobs/view/technical-documentation-specialist-at-optikprecision-4462911867",
+    "summary": "Senior Specialist Technical Writer role at Infineon Technologies in Bangalore.",
+    "apply_url": "https://in.linkedin.com/jobs/view/senior-specialist-technical-writer-at-infineon-technologies-4474310054",
     "naukri_url": null,
     "source": "LinkedIn",
-    "date": "2026-12-15",
-    "verified_at": "2026-12-15T08:21:30Z"
+    "date": "2026-12-16",
+    "verified_at": "2026-12-16T05:02:53Z"
+  },
+  {
+    "id": "179381c4",
+    "job_title": "Technical Writer (Content Engineer)",
+    "company": "Cohesity",
+    "location": "Bangalore Rural, Karnataka",
+    "experience": "2-6 Yrs",
+    "skills": [],
+    "summary": "Technical Writer (Content Engineer) role at Cohesity in Bangalore.",
+    "apply_url": "https://in.linkedin.com/jobs/view/technical-writer-content-engineer-at-cohesity-4500239984",
+    "naukri_url": null,
+    "source": "LinkedIn",
+    "date": "2026-12-16",
+    "verified_at": "2026-12-16T05:02:53Z"
   },
   {
     "id": "673692f3",
@@ -58,49 +114,7 @@
     "naukri_url": null,
     "source": "LinkedIn",
     "date": "2026-12-15",
-    "verified_at": "2026-12-15T08:21:30Z"
-  },
-  {
-    "id": "c565c22a",
-    "job_title": "Technical Writer",
-    "company": "Nokia",
-    "location": "Bangalore",
-    "experience": "5-6 Yrs",
-    "skills": [],
-    "summary": "Technical Writer role at Nokia in Bangalore.",
-    "apply_url": "https://in.linkedin.com/jobs/view/technical-writer-at-nokia-4461893412",
-    "naukri_url": null,
-    "source": "LinkedIn",
-    "date": "2026-12-15",
-    "verified_at": "2026-12-15T08:21:30Z"
-  },
-  {
-    "id": "73430ae1",
-    "job_title": "UX Writer",
-    "company": "Angel One",
-    "location": "Bangalore",
-    "experience": "3 Yrs",
-    "skills": [],
-    "summary": "UX Writer role at Angel One in Bangalore.",
-    "apply_url": "https://in.linkedin.com/jobs/view/ux-writer-at-angel-one-4497947113",
-    "naukri_url": null,
-    "source": "LinkedIn",
-    "date": "2026-12-15",
-    "verified_at": "2026-12-15T08:21:30Z"
-  },
-  {
-    "id": "179381c4",
-    "job_title": "Technical Writer (Content Engineer)",
-    "company": "Cohesity",
-    "location": "Bangalore Rural, Karnataka",
-    "experience": "2-6 Yrs",
-    "skills": [],
-    "summary": "Technical Writer (Content Engineer) role at Cohesity in Bangalore.",
-    "apply_url": "https://in.linkedin.com/jobs/view/technical-writer-content-engineer-at-cohesity-4500239984",
-    "naukri_url": null,
-    "source": "LinkedIn",
-    "date": "2026-12-15",
-    "verified_at": "2026-12-15T08:21:30Z"
+    "verified_at": "2026-12-16T05:02:53Z"
   },
   {
     "id": "28e63d2d",
@@ -114,7 +128,7 @@
     "naukri_url": null,
     "source": "LinkedIn",
     "date": "2026-12-14",
-    "verified_at": "2026-12-15T08:21:30Z"
+    "verified_at": "2026-12-16T05:02:53Z"
   },
   {
     "id": "28715a7c",
@@ -128,21 +142,7 @@
     "naukri_url": null,
     "source": "LinkedIn",
     "date": "2026-12-14",
-    "verified_at": "2026-12-15T08:21:30Z"
-  },
-  {
-    "id": "2d422f33",
-    "job_title": "Senior Specialist Technical Writer",
-    "company": "Infineon Technologies",
-    "location": "Bengaluru East, Karnataka",
-    "experience": "Senior Level (5+ Yrs)",
-    "skills": [],
-    "summary": "",
-    "apply_url": "https://in.linkedin.com/jobs/view/senior-specialist-technical-writer-at-infineon-technologies-4474310054",
-    "naukri_url": null,
-    "source": "LinkedIn",
-    "date": "2026-12-14",
-    "verified_at": "2026-12-15T08:21:30Z"
+    "verified_at": "2026-12-16T05:02:53Z"
   },
   {
     "id": "c363e549",
@@ -156,7 +156,7 @@
     "naukri_url": null,
     "source": "LinkedIn",
     "date": "2026-12-14",
-    "verified_at": "2026-12-15T08:21:30Z"
+    "verified_at": "2026-12-16T05:02:53Z"
   },
   {
     "id": "55e70618",
@@ -170,7 +170,7 @@
     "naukri_url": null,
     "source": "LinkedIn",
     "date": "2026-12-12",
-    "verified_at": "2026-12-15T08:21:30Z"
+    "verified_at": "2026-12-16T05:02:53Z"
   },
   {
     "id": "2ebdf3e6",
@@ -184,7 +184,7 @@
     "naukri_url": null,
     "source": "LinkedIn",
     "date": "2026-12-10",
-    "verified_at": "2026-12-15T08:21:30Z"
+    "verified_at": "2026-12-16T05:02:53Z"
   },
   {
     "id": "672c16f5",
@@ -198,7 +198,7 @@
     "naukri_url": null,
     "source": "LinkedIn",
     "date": "2026-12-10",
-    "verified_at": "2026-12-15T08:21:30Z"
+    "verified_at": "2026-12-16T05:02:53Z"
   },
   {
     "id": "40d806b9",
@@ -212,6 +212,6 @@
     "naukri_url": null,
     "source": "LinkedIn",
     "date": "2026-12-08",
-    "verified_at": "2026-12-15T08:21:30Z"
+    "verified_at": "2026-12-16T05:02:53Z"
   }
 ]
