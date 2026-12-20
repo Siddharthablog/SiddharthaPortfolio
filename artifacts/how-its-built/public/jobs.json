@@ -1,5 +1,24 @@
 [
   {
+    "id": "f34f5a96",
+    "job_title": "Senior Technical Writer",
+    "company": "First Citizens India",
+    "location": "Bangalore",
+    "experience": "2 to 7 years",
+    "skills": [
+      "Microsoft Word",
+      "SharePoint",
+      "Adobe",
+      "Technical Writing"
+    ],
+    "summary": "",
+    "apply_url": "https://in.linkedin.com/jobs/view/technical-writer-at-first-citizens-india-4503747712",
+    "naukri_url": "https://www.naukri.com/job-listings-senior-technical-writer-first-citizens-india-bengaluru-2-to-7-years-171126033916",
+    "source": "LinkedIn + Naukri",
+    "date": "2026-12-20",
+    "verified_at": "2026-12-20T16:04:57Z"
+  },
+  {
     "id": "1fa05bb4",
     "job_title": "Documentation Engineer / Document Controller",
     "company": "Infosys",
@@ -16,7 +35,7 @@
     "naukri_url": "https://www.naukri.com/job-listings-documentation-engineer-document-controller-infosys-noida-bengaluru-2-to-6-years-030625019372",
     "source": "LinkedIn + Naukri",
     "date": "2026-12-10",
-    "verified_at": "2026-12-19T15:48:53Z"
+    "verified_at": "2026-12-20T16:04:57Z"
   },
   {
     "id": "6c1e28b0",
@@ -29,8 +48,8 @@
     "apply_url": "https://in.linkedin.com/jobs/view/senior-technical-writer-i-at-rubrik-4490907843",
     "naukri_url": null,
     "source": "LinkedIn",
-    "date": "2026-12-19",
-    "verified_at": "2026-12-19T15:48:53Z"
+    "date": "2026-12-20",
+    "verified_at": "2026-12-20T16:04:57Z"
   },
   {
     "id": "525f55ac",
@@ -43,8 +62,22 @@
     "apply_url": "https://in.linkedin.com/jobs/view/senior-content-writer-at-sprinto-4502123412",
     "naukri_url": null,
     "source": "LinkedIn",
-    "date": "2026-12-19",
-    "verified_at": "2026-12-19T15:48:53Z"
+    "date": "2026-12-20",
+    "verified_at": "2026-12-20T16:04:57Z"
+  },
+  {
+    "id": "df14e40c",
+    "job_title": "Documentation Specialist Validation Services",
+    "company": "Sartorius",
+    "location": "Bangalore",
+    "experience": "3 Yrs",
+    "skills": [],
+    "summary": "",
+    "apply_url": "https://in.linkedin.com/jobs/view/documentation-specialist-validation-services-at-sartorius-4501304964",
+    "naukri_url": null,
+    "source": "LinkedIn",
+    "date": "2026-12-20",
+    "verified_at": "2026-12-20T16:04:57Z"
   },
   {
     "id": "b445fee9",
@@ -58,21 +91,7 @@
     "naukri_url": null,
     "source": "LinkedIn",
     "date": "2026-12-19",
-    "verified_at": "2026-12-19T15:48:53Z"
-  },
-  {
-    "id": "df14e40c",
-    "job_title": "Documentation Specialist Validation Services",
-    "company": "Sartorius",
-    "location": "Bangalore",
-    "experience": "3 Yrs",
-    "skills": [],
-    "summary": "Documentation Specialist Validation Services role at Sartorius in Bangalore.",
-    "apply_url": "https://in.linkedin.com/jobs/view/documentation-specialist-validation-services-at-sartorius-4501304964",
-    "naukri_url": null,
-    "source": "LinkedIn",
-    "date": "2026-12-19",
-    "verified_at": "2026-12-19T15:48:53Z"
+    "verified_at": "2026-12-20T16:04:57Z"
   },
   {
     "id": "faf39b82",
@@ -86,7 +105,7 @@
     "naukri_url": null,
     "source": "LinkedIn",
     "date": "2026-12-19",
-    "verified_at": "2026-12-19T15:48:53Z"
+    "verified_at": "2026-12-20T16:04:57Z"
   },
   {
     "id": "73430ae1",
@@ -100,7 +119,7 @@
     "naukri_url": null,
     "source": "LinkedIn",
     "date": "2026-12-19",
-    "verified_at": "2026-12-19T15:48:53Z"
+    "verified_at": "2026-12-20T16:04:57Z"
   },
   {
     "id": "c363e549",
@@ -114,7 +133,7 @@
     "naukri_url": null,
     "source": "LinkedIn",
     "date": "2026-12-18",
-    "verified_at": "2026-12-19T15:48:53Z"
+    "verified_at": "2026-12-20T16:04:57Z"
   },
   {
     "id": "64e9d6ee",
@@ -128,7 +147,7 @@
     "naukri_url": null,
     "source": "LinkedIn",
     "date": "2026-12-16",
-    "verified_at": "2026-12-19T15:48:53Z"
+    "verified_at": "2026-12-20T16:04:57Z"
   },
   {
     "id": "e9d48101",
@@ -142,7 +161,7 @@
     "naukri_url": null,
     "source": "LinkedIn",
     "date": "2026-12-16",
-    "verified_at": "2026-12-19T15:48:53Z"
+    "verified_at": "2026-12-20T16:04:57Z"
   },
   {
     "id": "673692f3",
@@ -156,7 +175,7 @@
     "naukri_url": null,
     "source": "LinkedIn",
     "date": "2026-12-15",
-    "verified_at": "2026-12-19T15:48:53Z"
+    "verified_at": "2026-12-20T16:04:57Z"
   },
   {
     "id": "672c16f5",
@@ -170,63 +189,39 @@
     "naukri_url": null,
     "source": "LinkedIn",
     "date": "2026-12-10",
-    "verified_at": "2026-12-19T15:48:53Z"
+    "verified_at": "2026-12-20T16:04:57Z"
   },
   {
-    "id": "e81ad4c4",
+    "id": "def7ffb4",
+    "job_title": "Senior Technical Writer",
+    "company": "Cambium Networks",
+    "location": "Bangalore",
+    "experience": "4 to 9 years",
+    "skills": [],
+    "summary": "",
+    "apply_url": "https://www.naukri.com/job-listings-senior-technical-writer-cambium-networks-bengaluru-4-to-9-years-171226914853",
+    "naukri_url": "https://www.naukri.com/job-listings-senior-technical-writer-cambium-networks-bengaluru-4-to-9-years-171226914853",
+    "source": "Naukri",
+    "date": "2026-12-20",
+    "verified_at": "2026-12-20T16:04:57Z"
+  },
+  {
+    "id": "bd82be2b",
     "job_title": "Technical Writer",
-    "company": "Nexturn",
-    "location": "Bangalore",
-    "experience": "6-8 Yrs",
+    "company": "Axtria",
+    "location": "Noida",
+    "experience": "4-9 Yrs",
     "skills": [
-      "Technical Writing",
-      "DITA",
-      "ServiceNow",
-      "Product Documentation"
+      "Madcap Flare",
+      "Technical documentation",
+      "Senior",
+      "Technical"
     ],
     "summary": "",
-    "apply_url": "https://www.naukri.com/job-listings-technical-writer-nexturn-bengaluru-6-to-8-years-031226026092",
-    "naukri_url": "https://www.naukri.com/job-listings-technical-writer-nexturn-bengaluru-6-to-8-years-031226026092",
+    "apply_url": "https://www.naukri.com/job-listings-senior-technical-writer-cambium-networks-bengaluru-4-to-9-years-171226914853",
+    "naukri_url": "https://www.naukri.com/job-listings-senior-technical-writer-cambium-networks-bengaluru-4-to-9-years-171226914853",
     "source": "Naukri",
-    "date": "2026-12-19",
-    "verified_at": "2026-12-19T15:48:53Z"
-  },
-  {
-    "id": "bce8a284",
-    "job_title": "Technical Writer (Content Engineer)",
-    "company": "Veritas Software Technologies India Private Limited",
-    "location": "Bangalore",
-    "experience": "5-9 years",
-    "skills": [
-      "MadCap Flare",
-      "Git",
-      "Markdown",
-      "LLM"
-    ],
-    "summary": "",
-    "apply_url": "https://www.naukri.com/job-listings-technical-writer-content-engineer-veritas-software-technologies-india-private-limited-bengaluru-5-to-9-years-101226503206",
-    "naukri_url": "https://www.naukri.com/job-listings-technical-writer-content-engineer-veritas-software-technologies-india-private-limited-bengaluru-5-to-9-years-101226503206",
-    "source": "Naukri",
-    "date": "2026-12-19",
-    "verified_at": "2026-12-19T15:48:53Z"
-  },
-  {
-    "id": "fa7d0f87",
-    "job_title": "Business Analyst/Technical Writer- UIDAI",
-    "company": "National Institute for Smart Government (NISG)",
-    "location": "Bangalore",
-    "experience": "5-10 Yrs",
-    "skills": [
-      "Business Analysis",
-      "Technical Writing",
-      "API Documentation",
-      "Requirement Gathering"
-    ],
-    "summary": "",
-    "apply_url": "https://www.naukri.com/job-listings-business-analyst-technical-writer-uidai-bangalore-national-institute-for-smart-government-nisg-bengaluru-5-to-10-years-261026011497",
-    "naukri_url": "https://www.naukri.com/job-listings-business-analyst-technical-writer-uidai-bangalore-national-institute-for-smart-government-nisg-bengaluru-5-to-10-years-261026011497",
-    "source": "Naukri",
-    "date": "2026-12-18",
-    "verified_at": "2026-12-19T15:48:53Z"
+    "date": "2026-12-20",
+    "verified_at": "2026-12-20T16:04:57Z"
   }
 ]
