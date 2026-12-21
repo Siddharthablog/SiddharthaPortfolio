@@ -1,55 +1,103 @@
 [
   {
-    "id": "f34f5a96",
-    "job_title": "Senior Technical Writer",
-    "company": "First Citizens India",
+    "id": "6c1e28b0",
+    "job_title": "Sr Technical Writer I",
+    "company": "Rubrik",
     "location": "Bangalore",
-    "experience": "2 to 7 years",
+    "experience": "5-8 years",
     "skills": [
-      "Microsoft Word",
-      "SharePoint",
-      "Adobe",
       "Technical Writing"
     ],
     "summary": "",
-    "apply_url": "https://in.linkedin.com/jobs/view/technical-writer-at-first-citizens-india-4503747712",
-    "naukri_url": "https://www.naukri.com/job-listings-senior-technical-writer-first-citizens-india-bengaluru-2-to-7-years-171126033916",
+    "apply_url": "https://in.linkedin.com/jobs/view/senior-technical-writer-i-at-rubrik-4490907843",
+    "naukri_url": "https://www.naukri.com/job-listings-sr-technical-writer-i-rubrik-bengaluru-5-to-8-years-181126504158?src=companyPageJobsMob&xp=13&px=1",
     "source": "LinkedIn + Naukri",
-    "date": "2026-12-20",
-    "verified_at": "2026-12-20T16:04:57Z"
+    "date": "2026-12-21",
+    "verified_at": "2026-12-21T20:10:37Z"
   },
   {
-    "id": "1fa05bb4",
-    "job_title": "Documentation Engineer / Document Controller",
-    "company": "Infosys",
-    "location": "Bangalore",
-    "experience": "2 to 6 years",
-    "skills": [
-      "Technical Documentation",
-      "Document Control",
-      "O&M Manual Preparation",
-      "Stakeholder Management"
-    ],
-    "summary": "",
-    "apply_url": "https://in.linkedin.com/jobs/view/senior-technical-author-at-infosys-4473848997",
-    "naukri_url": "https://www.naukri.com/job-listings-documentation-engineer-document-controller-infosys-noida-bengaluru-2-to-6-years-030625019372",
-    "source": "LinkedIn + Naukri",
-    "date": "2026-12-10",
-    "verified_at": "2026-12-20T16:04:57Z"
-  },
-  {
-    "id": "6c1e28b0",
-    "job_title": "Senior Technical Writer I",
-    "company": "Rubrik",
-    "location": "Bangalore",
+    "id": "7fcdbd91",
+    "job_title": "Senior Technical Writer",
+    "company": "Cytiva",
+    "location": "Bengaluru East, Karnataka",
     "experience": "Senior Level (5+ Yrs)",
     "skills": [],
     "summary": "",
-    "apply_url": "https://in.linkedin.com/jobs/view/senior-technical-writer-i-at-rubrik-4490907843",
+    "apply_url": "https://in.linkedin.com/jobs/view/senior-technical-writer-at-cytiva-4493434447",
     "naukri_url": null,
     "source": "LinkedIn",
-    "date": "2026-12-20",
-    "verified_at": "2026-12-20T16:04:57Z"
+    "date": "2026-12-21",
+    "verified_at": "2026-12-21T20:10:37Z"
+  },
+  {
+    "id": "d0dfc6c3",
+    "job_title": "Technical content writer",
+    "company": "Eurofins",
+    "location": "Bangalore",
+    "experience": "1+ Yrs",
+    "skills": [],
+    "summary": "",
+    "apply_url": "https://in.linkedin.com/jobs/view/technical-content-writer-at-eurofins-4503488028",
+    "naukri_url": null,
+    "source": "LinkedIn",
+    "date": "2026-12-21",
+    "verified_at": "2026-12-21T20:10:37Z"
+  },
+  {
+    "id": "df14e40c",
+    "job_title": "Documentation Specialist Validation Services",
+    "company": "Sartorius",
+    "location": "Bangalore",
+    "experience": "3 Yrs",
+    "skills": [],
+    "summary": "",
+    "apply_url": "https://in.linkedin.com/jobs/view/documentation-specialist-validation-services-at-sartorius-4501304964",
+    "naukri_url": null,
+    "source": "LinkedIn",
+    "date": "2026-12-21",
+    "verified_at": "2026-12-21T20:10:37Z"
+  },
+  {
+    "id": "f34f5a96",
+    "job_title": "Technical Writer",
+    "company": "First Citizens India",
+    "location": "Bangalore",
+    "experience": "3+ Yrs",
+    "skills": [],
+    "summary": "",
+    "apply_url": "https://in.linkedin.com/jobs/view/technical-writer-at-first-citizens-india-4503747712",
+    "naukri_url": null,
+    "source": "LinkedIn",
+    "date": "2026-12-21",
+    "verified_at": "2026-12-21T20:10:37Z"
+  },
+  {
+    "id": "c363e549",
+    "job_title": "Technical Writer - India",
+    "company": "JumpCloud",
+    "location": "Bengaluru East, Karnataka",
+    "experience": "7+ Yrs",
+    "skills": [],
+    "summary": "Technical Writer - India role at JumpCloud in Bangalore.",
+    "apply_url": "https://in.linkedin.com/jobs/view/technical-writer-india-at-jumpcloud-4481469390",
+    "naukri_url": null,
+    "source": "LinkedIn",
+    "date": "2026-12-21",
+    "verified_at": "2026-12-21T20:10:37Z"
+  },
+  {
+    "id": "a2b84cbc",
+    "job_title": "Women's walkin hiring For Technical Writer",
+    "company": "Infosys BPM",
+    "location": "Greater Bengaluru Area",
+    "experience": "3+ Yrs",
+    "skills": [],
+    "summary": "Women's walkin hiring For Technical Writer role at Infosys BPM in Bangalore.",
+    "apply_url": "https://in.linkedin.com/jobs/view/women-s-walkin-hiring-for-technical-writer-at-infosys-bpm-4497384698",
+    "naukri_url": null,
+    "source": "LinkedIn",
+    "date": "2026-12-21",
+    "verified_at": "2026-12-21T20:10:37Z"
   },
   {
     "id": "525f55ac",
@@ -63,21 +111,7 @@
     "naukri_url": null,
     "source": "LinkedIn",
     "date": "2026-12-20",
-    "verified_at": "2026-12-20T16:04:57Z"
-  },
-  {
-    "id": "df14e40c",
-    "job_title": "Documentation Specialist Validation Services",
-    "company": "Sartorius",
-    "location": "Bangalore",
-    "experience": "3 Yrs",
-    "skills": [],
-    "summary": "",
-    "apply_url": "https://in.linkedin.com/jobs/view/documentation-specialist-validation-services-at-sartorius-4501304964",
-    "naukri_url": null,
-    "source": "LinkedIn",
-    "date": "2026-12-20",
-    "verified_at": "2026-12-20T16:04:57Z"
+    "verified_at": "2026-12-21T20:10:37Z"
   },
   {
     "id": "b445fee9",
@@ -91,21 +125,7 @@
     "naukri_url": null,
     "source": "LinkedIn",
     "date": "2026-12-19",
-    "verified_at": "2026-12-20T16:04:57Z"
-  },
-  {
-    "id": "faf39b82",
-    "job_title": "Technical Writer",
-    "company": "HONHR",
-    "location": "Chennai, Delhi, Kolkata, Mumbai, Bangalore",
-    "experience": "2-6 Yrs",
-    "skills": [],
-    "summary": "Technical Writer role at HONHR in Bangalore.",
-    "apply_url": "https://in.linkedin.com/jobs/view/technical-writer-in-chennai-delhi-kolkata-mumbai-bangalore-at-honhr-4498933546?position=50&pageNum=0&refId=Xy468%2FOa%2F6MSHR4vOrb%2FXg%3D%3D&trackingId=tFtVYTcFH8sk1Jxc%2F5PCnQ%3D%3D",
-    "naukri_url": null,
-    "source": "LinkedIn",
-    "date": "2026-12-19",
-    "verified_at": "2026-12-20T16:04:57Z"
+    "verified_at": "2026-12-21T20:10:37Z"
   },
   {
     "id": "73430ae1",
@@ -119,21 +139,7 @@
     "naukri_url": null,
     "source": "LinkedIn",
     "date": "2026-12-19",
-    "verified_at": "2026-12-20T16:04:57Z"
-  },
-  {
-    "id": "c363e549",
-    "job_title": "Technical Writer - India",
-    "company": "JumpCloud",
-    "location": "Bengaluru East, Karnataka",
-    "experience": "7+ Yrs",
-    "skills": [],
-    "summary": "Technical Writer - India role at JumpCloud in Bangalore.",
-    "apply_url": "https://in.linkedin.com/jobs/view/technical-writer-india-at-jumpcloud-4481469390",
-    "naukri_url": null,
-    "source": "LinkedIn",
-    "date": "2026-12-18",
-    "verified_at": "2026-12-20T16:04:57Z"
+    "verified_at": "2026-12-21T20:10:37Z"
   },
   {
     "id": "64e9d6ee",
@@ -147,7 +153,7 @@
     "naukri_url": null,
     "source": "LinkedIn",
     "date": "2026-12-16",
-    "verified_at": "2026-12-20T16:04:57Z"
+    "verified_at": "2026-12-21T20:10:37Z"
   },
   {
     "id": "e9d48101",
@@ -161,7 +167,7 @@
     "naukri_url": null,
     "source": "LinkedIn",
     "date": "2026-12-16",
-    "verified_at": "2026-12-20T16:04:57Z"
+    "verified_at": "2026-12-21T20:10:37Z"
   },
   {
     "id": "673692f3",
@@ -175,7 +181,7 @@
     "naukri_url": null,
     "source": "LinkedIn",
     "date": "2026-12-15",
-    "verified_at": "2026-12-20T16:04:57Z"
+    "verified_at": "2026-12-21T20:10:37Z"
   },
   {
     "id": "672c16f5",
@@ -189,39 +195,20 @@
     "naukri_url": null,
     "source": "LinkedIn",
     "date": "2026-12-10",
-    "verified_at": "2026-12-20T16:04:57Z"
+    "verified_at": "2026-12-21T20:10:37Z"
   },
   {
-    "id": "def7ffb4",
+    "id": "627dac2d",
     "job_title": "Senior Technical Writer",
-    "company": "Cambium Networks",
+    "company": "Okta Identity India Private Limited",
     "location": "Bangalore",
-    "experience": "4 to 9 years",
+    "experience": "4-9 Yrs",
     "skills": [],
     "summary": "",
-    "apply_url": "https://www.naukri.com/job-listings-senior-technical-writer-cambium-networks-bengaluru-4-to-9-years-171226914853",
-    "naukri_url": "https://www.naukri.com/job-listings-senior-technical-writer-cambium-networks-bengaluru-4-to-9-years-171226914853",
+    "apply_url": "https://www.naukri.com/job-listings-senior-technical-writer-okta-identity-india-private-limited-bengaluru-4-to-9-years-111126927831",
+    "naukri_url": "https://www.naukri.com/job-listings-senior-technical-writer-okta-identity-india-private-limited-bengaluru-4-to-9-years-111126927831",
     "source": "Naukri",
-    "date": "2026-12-20",
-    "verified_at": "2026-12-20T16:04:57Z"
-  },
-  {
-    "id": "bd82be2b",
-    "job_title": "Technical Writer",
-    "company": "Axtria",
-    "location": "Noida",
-    "experience": "4-9 Yrs",
-    "skills": [
-      "Madcap Flare",
-      "Technical documentation",
-      "Senior",
-      "Technical"
-    ],
-    "summary": "",
-    "apply_url": "https://www.naukri.com/job-listings-senior-technical-writer-cambium-networks-bengaluru-4-to-9-years-171226914853",
-    "naukri_url": "https://www.naukri.com/job-listings-senior-technical-writer-cambium-networks-bengaluru-4-to-9-years-171226914853",
-    "source": "Naukri",
-    "date": "2026-12-20",
-    "verified_at": "2026-12-20T16:04:57Z"
+    "date": "2026-12-21",
+    "verified_at": "2026-12-21T20:10:37Z"
   }
 ]
