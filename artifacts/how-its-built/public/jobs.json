@@ -11,7 +11,7 @@
     "naukri_url": null,
     "source": "LinkedIn",
     "date": "2026-12-21",
-    "verified_at": "2026-12-22T17:51:28Z"
+    "verified_at": "2026-12-23T17:41:39Z"
   },
   {
     "id": "d0dfc6c3",
@@ -25,7 +25,7 @@
     "naukri_url": null,
     "source": "LinkedIn",
     "date": "2026-12-21",
-    "verified_at": "2026-12-22T17:51:28Z"
+    "verified_at": "2026-12-23T17:41:39Z"
   },
   {
     "id": "df14e40c",
@@ -39,7 +39,7 @@
     "naukri_url": null,
     "source": "LinkedIn",
     "date": "2026-12-21",
-    "verified_at": "2026-12-22T17:51:28Z"
+    "verified_at": "2026-12-23T17:41:39Z"
   },
   {
     "id": "525f55ac",
@@ -53,7 +53,7 @@
     "naukri_url": null,
     "source": "LinkedIn",
     "date": "2026-12-20",
-    "verified_at": "2026-12-22T17:51:28Z"
+    "verified_at": "2026-12-23T17:41:39Z"
   },
   {
     "id": "b445fee9",
@@ -67,48 +67,6 @@
     "naukri_url": null,
     "source": "LinkedIn",
     "date": "2026-12-19",
-    "verified_at": "2026-12-22T17:51:28Z"
-  },
-  {
-    "id": "73430ae1",
-    "job_title": "UX Writer",
-    "company": "Angel One",
-    "location": "Bangalore",
-    "experience": "3 Yrs",
-    "skills": [],
-    "summary": "UX Writer role at Angel One in Bangalore.",
-    "apply_url": "https://in.linkedin.com/jobs/view/ux-writer-at-angel-one-4497947113",
-    "naukri_url": null,
-    "source": "LinkedIn",
-    "date": "2026-12-19",
-    "verified_at": "2026-12-22T17:51:28Z"
-  },
-  {
-    "id": "64e9d6ee",
-    "job_title": "Documentation Specialist Validation Services",
-    "company": "Sartorius",
-    "location": "Bangalore",
-    "experience": "3 Yrs",
-    "skills": [],
-    "summary": "Documentation Specialist Validation Services role at Sartorius in Bangalore.",
-    "apply_url": "https://in.linkedin.com/jobs/view/documentation-specialist-validation-services-at-sartorius-4501304964?refId=1O6Nw6v8R5oxxSYaLRgFbg%3D%3D&trackingId=D2UmtnWNqQAqDoTY5OLByw%3D%3D",
-    "naukri_url": null,
-    "source": "LinkedIn",
-    "date": "2026-12-16",
-    "verified_at": "2026-12-22T17:51:28Z"
-  },
-  {
-    "id": "673692f3",
-    "job_title": "Senior Technical Writer II",
-    "company": "Couchbase",
-    "location": "Bangalore",
-    "experience": "3+ Yrs",
-    "skills": [],
-    "summary": "Senior Technical Writer II role at Couchbase in Bangalore.",
-    "apply_url": "https://in.linkedin.com/jobs/view/senior-technical-writer-ii-at-couchbase-4499385152",
-    "naukri_url": null,
-    "source": "LinkedIn",
-    "date": "2026-12-15",
-    "verified_at": "2026-12-22T17:51:28Z"
+    "verified_at": "2026-12-23T17:41:39Z"
   }
 ]
