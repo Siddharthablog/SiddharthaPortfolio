@@ -1,1 +1,35 @@
-[]
+[
+  {
+    "id": "6c1e28b0",
+    "job_title": "Sr Technical Writer I",
+    "company": "Rubrik",
+    "location": "Bangalore",
+    "experience": "5-8 years",
+    "skills": [
+      "Technical Writing",
+      "Documentation",
+      "Product Documentation",
+      "UX Writing"
+    ],
+    "summary": "",
+    "apply_url": "https://in.linkedin.com/jobs/view/senior-technical-writer-i-at-rubrik-4490907843",
+    "naukri_url": "https://www.naukri.com/job-listings-sr-technical-writer-i-rubrik-bengaluru-5-to-8-years-181126504158?src=companyPageJobsMob&xp=13&px=1",
+    "source": "LinkedIn + Naukri",
+    "date": "2027-01-01",
+    "verified_at": "2027-01-01T18:50:42Z"
+  },
+  {
+    "id": "64e9d6ee",
+    "job_title": "Documentation Specialist Validation Services",
+    "company": "Sartorius",
+    "location": "Bangalore",
+    "experience": "Mid-Senior Level",
+    "skills": [],
+    "summary": "",
+    "apply_url": "https://in.linkedin.com/jobs/view/documentation-specialist-validation-services-at-sartorius-4501304964?refId=1O6Nw6v8R5oxxSYaLRgFbg%3D%3D&trackingId=D2UmtnWNqQAqDoTY5OLByw%3D%3D",
+    "naukri_url": null,
+    "source": "LinkedIn",
+    "date": "2027-01-01",
+    "verified_at": "2027-01-01T18:50:42Z"
+  }
+]
